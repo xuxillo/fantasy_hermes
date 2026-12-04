@@ -1,0 +1,15 @@
+{
+  "store_id": "ad37d72b8fc843b2943d665cc504a4cd",
+  "layout_version": 3,
+  "min_reader_layout": 3,
+  "manifest_format": 1,
+  "state_schema": 2,
+  "catalog_schema": 2,
+  "derive_version": 8,
+  "created_by": "3.2.0",
+  "created_at": "2026-11-24T18:21:55+00:00",
+  "last_writer": {
+    "app_version": "3.2.0",
+    "at": "2026-11-24T18:21:55+00:00"
+  }
+}

@@ -1,0 +1,42 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# next.js build output
+/.next
+/out
+
+# production build
+/build
+
+# miscellaneous
+.DS_Store
+*.pem
+local-statics
+
+# debug
+*.min.js
+
+# environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# logs
+*.log
+logs/
+
+# vercel
+.vercel
+
+# IDE
+.vscode/
+.idea/
+.vercel
+.env*

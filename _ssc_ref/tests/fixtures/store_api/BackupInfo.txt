@@ -1,0 +1,11 @@
+# sofascore_scraper.store.BackupInfo
+# kaynak: sofascore_scraper/store/backup.py
+@dataclass(frozen=True)
+class BackupInfo:
+    name: str
+    path: str
+    scope: str
+    with_env: bool
+    created_at: str
+    size: int
+    format: Optional[int] = None

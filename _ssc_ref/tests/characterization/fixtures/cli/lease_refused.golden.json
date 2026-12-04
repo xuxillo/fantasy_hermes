@@ -1,0 +1,136 @@
+{
+ "after_the_lease_is_released": {
+  "argv": [
+   "refresh"
+  ],
+  "exit_code": 0,
+  "files": {},
+  "request_layer_loaded": true,
+  "requests": [],
+  "sleeps": {},
+  "stderr": [
+   "LOG INFO ConfigManager: 1 leagues loaded",
+   "LOG INFO ConfigManager: Configuration manager started: 1 leagues loaded (<SANDBOX>/config/leagues.txt)",
+   "LOG INFO SyncService: Refreshing 0 provisional records..."
+  ],
+  "stdout": [
+   "Refresh: 0 matches refreshed, 0 changed, 0 failed"
+  ]
+ },
+ "csv_export_is_not_refused": {
+  "argv": [
+   "export"
+  ],
+  "exit_code": 0,
+  "files": {
+   "added": {
+    "data/match_details/processed/events-wide_<date-time>.csv": "sha256:cff343a91bb1"
+   }
+  },
+  "request_layer_loaded": false,
+  "requests": [],
+  "sleeps": {},
+  "stderr": [
+   "LOG INFO ExportService: CSV export of 4 matches written: <SANDBOX>/data/match_details/processed/events-wide_<date-time>.csv"
+  ],
+  "stdout": [
+   "Export written: <SANDBOX>/data/match_details/processed/events-wide_<date-time>.csv (4 matches)"
+  ]
+ },
+ "recheck_then_update": {
+  "argv": [
+   "sync",
+   "--recheck-unavailable",
+   "all"
+  ],
+  "exit_code": 6,
+  "files": {},
+  "request_layer_loaded": true,
+  "requests": [],
+  "sleeps": {},
+  "stderr": [
+   "LOG INFO ConfigManager: 1 leagues loaded",
+   "LOG INFO ConfigManager: Configuration manager started: 1 leagues loaded (<SANDBOX>/config/leagues.txt)",
+   "A job is already running: A job is already running on this data directory.",
+   "Held by process <pid> on <host> (job) since <time>"
+  ],
+  "stdout": []
+ },
+ "recheck_unavailable": {
+  "argv": [
+   "data",
+   "recheck-unavailable"
+  ],
+  "exit_code": 6,
+  "files": {},
+  "request_layer_loaded": true,
+  "requests": [],
+  "sleeps": {},
+  "stderr": [
+   "LOG INFO ConfigManager: 1 leagues loaded",
+   "LOG INFO ConfigManager: Configuration manager started: 1 leagues loaded (<SANDBOX>/config/leagues.txt)",
+   "A job is already running: A job is already running on this data directory.",
+   "Held by process <pid> on <host> (job) since <time>"
+  ],
+  "stdout": []
+ },
+ "refresh_only": {
+  "argv": [
+   "refresh"
+  ],
+  "exit_code": 6,
+  "files": {},
+  "request_layer_loaded": true,
+  "requests": [],
+  "sleeps": {},
+  "stderr": [
+   "LOG INFO ConfigManager: 1 leagues loaded",
+   "LOG INFO ConfigManager: Configuration manager started: 1 leagues loaded (<SANDBOX>/config/leagues.txt)",
+   "A job is already running: A job is already running on this data directory.",
+   "Held by process <pid> on <host> (job) since <time>"
+  ],
+  "stdout": []
+ },
+ "update_all": {
+  "argv": [
+   "sync"
+  ],
+  "exit_code": 6,
+  "files": {
+   "added": {
+    "logs/sofascore_scraper.log": "<binary>"
+   }
+  },
+  "request_layer_loaded": true,
+  "requests": [],
+  "sleeps": {},
+  "stderr": [
+   "LOG INFO ConfigManager: 1 leagues loaded",
+   "LOG INFO ConfigManager: Configuration manager started: 1 leagues loaded (<SANDBOX>/config/leagues.txt)",
+   "A job is already running: A job is already running on this data directory.",
+   "Held by process <pid> on <host> (job) since <time>"
+  ],
+  "stdout": []
+ },
+ "update_all_tr": {
+  "argv": [
+   "sync"
+  ],
+  "exit_code": 6,
+  "files": {
+   "added": {
+    "logs/sofascore_scraper.log": "<binary>"
+   }
+  },
+  "request_layer_loaded": true,
+  "requests": [],
+  "sleeps": {},
+  "stderr": [
+   "LOG INFO ConfigManager: 1 leagues loaded",
+   "LOG INFO ConfigManager: Configuration manager started: 1 leagues loaded (<SANDBOX>/config/leagues.txt)",
+   "Bir iş zaten çalışıyor: A job is already running on this data directory.",
+   "Tutan süreç: <pid>, makine: <host> (job); başlangıç: <time>"
+  ],
+  "stdout": []
+ }
+}

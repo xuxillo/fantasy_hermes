@@ -1,0 +1,265 @@
+.performance {
+  margin-top: 18px;
+  padding: 16px;
+
+  border-radius: 14px;
+  background: #f1f1ef;
+}
+
+
+/* Resumen superior */
+
+.summary {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+
+  margin-bottom: 14px;
+  .summaryItem {
+  min-width: 72px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+}
+
+.summary span {
+  padding: 6px 10px;
+
+  border-radius: 10px;
+
+  background: #f6faf5;
+  border: 1px solid #e3efdf;
+
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.summaryItem small {
+  
+  color: #777;
+  font-size: 0.8rem;
+  font-weight: 400;
+
+  text-align: center;
+}
+
+
+
+/* Zona gráfica */
+
+.chart {
+  display: flex;
+  align-items: flex-end;
+
+  overflow-x: auto;
+
+  padding: 14px 10px 8px;
+
+   min-height: 280px;
+
+  gap: 4px;
+
+  border-radius: 12px;
+
+  background: #f6faf5;
+  border: 1px solid #e3efdf;
+}
+
+
+.columnWrapper {
+  min-width: 60px;
+
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  height: 200px;
+}
+
+
+/* Iconos */
+
+.points {
+  height: 22px;
+
+  display: flex;
+  align-items: center;
+
+  font-size: 0.75rem;
+}
+
+
+/* Barra */
+
+.column {
+  width: 80%;
+ 
+  position: relative;
+
+  min-height: 8px;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  border-radius: 7px 7px 2px 2px;
+
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.column strong {
+  margin-top: 5px;
+}
+
+
+/* Jornada */
+
+.columnWrapper span {
+  margin-top: 8px;
+
+  font-size: 0.75rem;
+  color: #666;
+}
+
+
+/* Colores puntos */
+
+.negative {
+  background: #e57373;
+  color: white;
+}
+
+.low {
+  background: #e7f6e3;
+  color: #333;
+}
+
+.medium {
+  background: #bfe8b7;
+  color: #333;
+}
+
+.high {
+  background: #7bcf72;
+  color: white;
+}
+
+.gold {
+  background: #d4af37;
+  color: white;
+}
+.negativeColumn {
+  transform: translateY(50%);
+}
+.events {
+  position: absolute;
+bottom: calc(100% + 4px);
+left: 50%;
+transform: translateX(-50%);
+
+  width: 100%;
+  max-width: 60px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0px;
+
+  font-size: 0.9rem;
+
+  overflow-wrap: break-word;
+}
+.goals {
+  display: flex;
+  justify-content: center;
+  gap: 0px;
+}
+
+.assists {
+  display: flex;
+  justify-content: center;
+  gap: 0px;
+  margin-top: -7px;
+}
+.barArea {
+  height: 170px;
+  width: 100%;
+
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+}
+.positiveZone {
+  height: auto;
+  width: 100%;
+
+  position: relative;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+
+.zeroLine {
+  height: 2px;
+  width: 100%;
+
+  background: #bdbdbd;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.zeroLine strong {
+  display: block;
+}
+
+
+.negativeZone {
+ height: 35px;
+  width: 100%;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+.column strong {
+  color: #222;
+}
+.zeroPoint {
+  color: #222;
+  font-size: 1rem;
+  font-weight: 700;
+}
+.smallNegative {
+  transform: translateY(8px);
+}
+.smallPositive {
+  transform: translateY(-20px);
+}
+
+.zeroPoint {
+  position: relative;
+  top: -12px;
+
+  color: #222;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+.pointsNumber {
+  color: #222;
+  font-size: 0.8rem;
+  font-weight: 700;
+}

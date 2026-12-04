@@ -1,0 +1,129 @@
+{
+ "argv": [
+  "--json",
+  "doctor",
+  "--only",
+  "profile,data_dir,config_dir,config,env"
+ ],
+ "exit_code": 0,
+ "files": {},
+ "request_layer_loaded": false,
+ "requests": [],
+ "sleeps": {},
+ "src_modules": [
+  "sofascore_scraper",
+  "sofascore_scraper.cli",
+  "sofascore_scraper.cli.commands",
+  "sofascore_scraper.cli.commands.backup",
+  "sofascore_scraper.cli.commands.catalog",
+  "sofascore_scraper.cli.commands.data",
+  "sofascore_scraper.cli.commands.events",
+  "sofascore_scraper.cli.commands.export",
+  "sofascore_scraper.cli.commands.follows",
+  "sofascore_scraper.cli.commands.jobs",
+  "sofascore_scraper.cli.commands.meta",
+  "sofascore_scraper.cli.commands.migrate",
+  "sofascore_scraper.cli.commands.serve",
+  "sofascore_scraper.cli.commands.status",
+  "sofascore_scraper.cli.commands.sync",
+  "sofascore_scraper.cli.commands.trust",
+  "sofascore_scraper.cli.commands.watch",
+  "sofascore_scraper.cli.exit_codes",
+  "sofascore_scraper.cli.main",
+  "sofascore_scraper.cli.output",
+  "sofascore_scraper.cli.removed_flags",
+  "sofascore_scraper.cli.signals",
+  "sofascore_scraper.config",
+  "sofascore_scraper.config.loader",
+  "sofascore_scraper.config.schema",
+  "sofascore_scraper.config.settings",
+  "sofascore_scraper.doctor",
+  "sofascore_scraper.errors",
+  "sofascore_scraper.exceptions",
+  "sofascore_scraper.language",
+  "sofascore_scraper.paths",
+  "sofascore_scraper.redact",
+  "sofascore_scraper.sports",
+  "sofascore_scraper.store",
+  "sofascore_scraper.store.errors",
+  "sofascore_scraper.store.files",
+  "sofascore_scraper.store.layout",
+  "sofascore_scraper.version"
+ ],
+ "stderr": [],
+ "stdout": {
+  "checks": [
+   {
+    "code": "profile_new",
+    "detail": {
+     "path": "<SANDBOX>/browser-profile"
+    },
+    "fix": null,
+    "fix_command": null,
+    "id": "profile",
+    "label": "Browser profile",
+    "status": "ok",
+    "summary": "<SANDBOX>/browser-profile (does not exist yet; it is created on first use)"
+   },
+   {
+    "code": "data_dir_ok",
+    "detail": {
+     "path": "<SANDBOX>/data"
+    },
+    "fix": null,
+    "fix_command": null,
+    "id": "data_dir",
+    "label": "Data folder",
+    "status": "ok",
+    "summary": "<SANDBOX>/data (does not exist yet; it is created on first use)"
+   },
+   {
+    "code": "config_dir_ok",
+    "detail": {
+     "path": "<SANDBOX>/config"
+    },
+    "fix": null,
+    "fix_command": null,
+    "id": "config_dir",
+    "label": "Config folder",
+    "status": "ok",
+    "summary": "<SANDBOX>/config"
+   },
+   {
+    "code": "config_none",
+    "detail": {
+     "path": null,
+     "search_disabled": true
+    },
+    "fix": null,
+    "fix_command": null,
+    "id": "config",
+    "label": "Config file",
+    "status": "ok",
+    "summary": "The config file search is off (SOFASCORE_CONFIG=none)"
+   },
+   {
+    "code": "env_ok",
+    "detail": {
+     "exists": true,
+     "path": "<SANDBOX>/.env"
+    },
+    "fix": null,
+    "fix_command": null,
+    "id": "env",
+    "label": "Settings (environment and .env)",
+    "status": "ok",
+    "summary": "<SANDBOX>/.env: 1 settings, all valid"
+   }
+  ],
+  "counts": {
+   "fail": 0,
+   "ok": 5,
+   "warn": 0
+  },
+  "language": "en",
+  "ok": true,
+  "root": "<REPO>",
+  "status": "ok"
+ }
+}

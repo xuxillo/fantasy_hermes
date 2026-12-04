@@ -1,0 +1,7 @@
+# sofascore_scraper.store.ExportFile
+# kaynak: sofascore_scraper/store/export.py
+@dataclass(frozen=True)
+class ExportFile:
+    name: str
+    size: int
+    modified_at: float

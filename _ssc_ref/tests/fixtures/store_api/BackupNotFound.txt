@@ -1,0 +1,4 @@
+# sofascore_scraper.store.BackupNotFound
+# kaynak: sofascore_scraper/store/backup.py
+class BackupNotFound(StoreError):
+    default_message = ...

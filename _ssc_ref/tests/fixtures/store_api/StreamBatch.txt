@@ -1,0 +1,8 @@
+# sofascore_scraper.store.StreamBatch
+# kaynak: sofascore_scraper/store/streams.py
+@dataclass(frozen=True)
+class StreamBatch:
+    stream_id: str
+    events: Tuple[StreamRecord, ...]
+    last_seq: int
+    gap: bool

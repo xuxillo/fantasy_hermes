@@ -1,0 +1,4 @@
+# sofascore_scraper.store.PayloadMissing
+# kaynak: sofascore_scraper/store/errors.py
+class PayloadMissing(StoreError):
+    default_message = ...

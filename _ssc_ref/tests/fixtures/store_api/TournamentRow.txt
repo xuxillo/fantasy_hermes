@@ -1,0 +1,10 @@
+# sofascore_scraper.store.TournamentRow
+# kaynak: sofascore_scraper/store/entities.py
+@dataclass(frozen=True)
+class TournamentRow:
+    id: int
+    sport: Optional[str]
+    category_id: Optional[int]
+    name: Optional[str]
+    slug: Optional[str]
+    updated_at: int

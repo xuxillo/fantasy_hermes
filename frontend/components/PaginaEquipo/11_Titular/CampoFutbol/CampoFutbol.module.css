@@ -1,0 +1,61 @@
+.pitch {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #e8f5e9;
+}
+
+.pitchImage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.playersArea {
+  position: absolute;
+  inset: 0;
+  pointer-events: auto;
+}
+
+.positionSlot {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  width: 80px;
+  /* Centra la tarjeta del jugador sobre el punto del campo */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.positionSlot > * {
+  pointer-events: auto;
+}
+
+.benchSpot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  /* El campo se mantiene 16:9 también en móvil: si se cambia el
+     aspect-ratio, object-fit: cover recorta la imagen y las coordenadas
+     en % de la formación rotada dejan de coincidir con el campo.
+     En su lugar, se escalan las tarjetas hacia abajo. */
+  .positionSlot {
+    width: 70px;
+    transform: translate(-50%, -50%) scale(0.75);
+  }
+}
+
+@media (max-width: 480px) {
+  .positionSlot {
+    width: 60px;
+    transform: translate(-50%, -50%) scale(0.62);
+  }
+}

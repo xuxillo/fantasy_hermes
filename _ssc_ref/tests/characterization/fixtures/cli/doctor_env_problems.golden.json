@@ -1,0 +1,174 @@
+{
+ "json": {
+  "argv": [
+   "--json",
+   "doctor",
+   "--only",
+   "env"
+  ],
+  "exit_code": 1,
+  "files": {},
+  "request_layer_loaded": false,
+  "requests": [],
+  "sleeps": {},
+  "src_modules": [
+   "sofascore_scraper",
+   "sofascore_scraper.cli",
+   "sofascore_scraper.cli.commands",
+   "sofascore_scraper.cli.commands.backup",
+   "sofascore_scraper.cli.commands.catalog",
+   "sofascore_scraper.cli.commands.data",
+   "sofascore_scraper.cli.commands.events",
+   "sofascore_scraper.cli.commands.export",
+   "sofascore_scraper.cli.commands.follows",
+   "sofascore_scraper.cli.commands.jobs",
+   "sofascore_scraper.cli.commands.meta",
+   "sofascore_scraper.cli.commands.migrate",
+   "sofascore_scraper.cli.commands.serve",
+   "sofascore_scraper.cli.commands.status",
+   "sofascore_scraper.cli.commands.sync",
+   "sofascore_scraper.cli.commands.trust",
+   "sofascore_scraper.cli.commands.watch",
+   "sofascore_scraper.cli.exit_codes",
+   "sofascore_scraper.cli.main",
+   "sofascore_scraper.cli.output",
+   "sofascore_scraper.cli.removed_flags",
+   "sofascore_scraper.cli.signals",
+   "sofascore_scraper.config",
+   "sofascore_scraper.config.loader",
+   "sofascore_scraper.config.schema",
+   "sofascore_scraper.config.settings",
+   "sofascore_scraper.doctor",
+   "sofascore_scraper.errors",
+   "sofascore_scraper.exceptions",
+   "sofascore_scraper.language",
+   "sofascore_scraper.paths",
+   "sofascore_scraper.redact",
+   "sofascore_scraper.sports",
+   "sofascore_scraper.store",
+   "sofascore_scraper.store.errors",
+   "sofascore_scraper.store.files",
+   "sofascore_scraper.store.layout",
+   "sofascore_scraper.version"
+  ],
+  "stderr": [
+   "python-dotenv could not parse statement starting at line 4",
+   "python-dotenv could not parse statement starting at line 4",
+   "python-dotenv could not parse statement starting at line 4"
+  ],
+  "stdout": {
+   "checks": [
+    {
+     "code": "env_invalid",
+     "detail": {
+      "exists": true,
+      "path": "<SANDBOX>/.env",
+      "problems": [
+       {
+        "key": "line 4",
+        "message": "line 4 cannot be parsed and is ignored: this is not a setting",
+        "origin": "env_file",
+        "status": "fail"
+       },
+       {
+        "key": "REQUEST_TIMEOUT",
+        "message": "REQUEST_TIMEOUT (set in .env) is no longer read (the 2.x names were removed in 3.1): use SOFASCORE_CLIENT__TIMEOUT_SECONDS (or client.timeout_seconds in the config file)",
+        "origin": "env_file",
+        "status": "warn"
+       },
+       {
+        "key": "SOFASCORE_CLIENT__BASE_URL",
+        "message": "SOFASCORE_CLIENT__BASE_URL=https://example.org/api: not an https SofaScore address (default: https://www.sofascore.com/api/v1)",
+        "origin": "env_file",
+        "status": "warn"
+       }
+      ]
+     },
+     "fix": "Edit <SANDBOX>/.env (.env.example lists the names; `ssc config init --from-legacy` turns 2.x settings into a config file)",
+     "fix_command": null,
+     "id": "env",
+     "label": "Settings (environment and .env)",
+     "status": "fail",
+     "summary": "3 problems: line 4, REQUEST_TIMEOUT, SOFASCORE_CLIENT__BASE_URL"
+    }
+   ],
+   "counts": {
+    "fail": 1,
+    "ok": 0,
+    "warn": 0
+   },
+   "language": "en",
+   "ok": false,
+   "root": "<REPO>",
+   "status": "fail"
+  }
+ },
+ "text": {
+  "argv": [
+   "doctor",
+   "--only",
+   "env"
+  ],
+  "exit_code": 1,
+  "files": {},
+  "request_layer_loaded": false,
+  "requests": [],
+  "sleeps": {},
+  "src_modules": [
+   "sofascore_scraper",
+   "sofascore_scraper.cli",
+   "sofascore_scraper.cli.commands",
+   "sofascore_scraper.cli.commands.backup",
+   "sofascore_scraper.cli.commands.catalog",
+   "sofascore_scraper.cli.commands.data",
+   "sofascore_scraper.cli.commands.events",
+   "sofascore_scraper.cli.commands.export",
+   "sofascore_scraper.cli.commands.follows",
+   "sofascore_scraper.cli.commands.jobs",
+   "sofascore_scraper.cli.commands.meta",
+   "sofascore_scraper.cli.commands.migrate",
+   "sofascore_scraper.cli.commands.serve",
+   "sofascore_scraper.cli.commands.status",
+   "sofascore_scraper.cli.commands.sync",
+   "sofascore_scraper.cli.commands.trust",
+   "sofascore_scraper.cli.commands.watch",
+   "sofascore_scraper.cli.exit_codes",
+   "sofascore_scraper.cli.main",
+   "sofascore_scraper.cli.output",
+   "sofascore_scraper.cli.removed_flags",
+   "sofascore_scraper.cli.signals",
+   "sofascore_scraper.config",
+   "sofascore_scraper.config.loader",
+   "sofascore_scraper.config.schema",
+   "sofascore_scraper.config.settings",
+   "sofascore_scraper.doctor",
+   "sofascore_scraper.errors",
+   "sofascore_scraper.exceptions",
+   "sofascore_scraper.language",
+   "sofascore_scraper.paths",
+   "sofascore_scraper.redact",
+   "sofascore_scraper.sports",
+   "sofascore_scraper.store",
+   "sofascore_scraper.store.errors",
+   "sofascore_scraper.store.files",
+   "sofascore_scraper.store.layout",
+   "sofascore_scraper.version"
+  ],
+  "stderr": [
+   "python-dotenv could not parse statement starting at line 4",
+   "python-dotenv could not parse statement starting at line 4",
+   "python-dotenv could not parse statement starting at line 4"
+  ],
+  "stdout": [
+   "SofaScore Scraper — environment check",
+   "",
+   "[FAIL] Settings (environment and .env): 3 problems: line 4, REQUEST_TIMEOUT, SOFASCORE_CLIENT__BASE_URL",
+   "       - line 4 cannot be parsed and is ignored: this is not a setting",
+   "       - REQUEST_TIMEOUT (set in .env) is no longer read (the 2.x names were removed in 3.1): use SOFASCORE_CLIENT__TIMEOUT_SECONDS (or client.timeout_seconds in the config file)",
+   "       - SOFASCORE_CLIENT__BASE_URL=https://example.org/api: not an https SofaScore address (default: https://www.sofascore.com/api/v1)",
+   "       Fix: Edit <SANDBOX>/.env (.env.example lists the names; `ssc config init --from-legacy` turns 2.x settings into a config file)",
+   "",
+   "Result: 1 failed, 0 warning(s), 0 ok."
+  ]
+ }
+}

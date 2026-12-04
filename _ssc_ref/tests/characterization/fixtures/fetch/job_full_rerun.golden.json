@@ -1,0 +1,106 @@
+{
+ "markers": {
+  "9100002": {
+   "lineups": {
+    "empty": 2,
+    "error": null,
+    "unverified": 0
+   },
+   "pregame_form": {
+    "empty": 2,
+    "error": null,
+    "unverified": 0
+   }
+  }
+ },
+ "second_run": {
+  "job": {
+   "circuit_breaker_triggered": false,
+   "log": [
+    "[Running] The season list of league 17 is up to date; it is not read again.",
+    "[Running] The matches of league 17, season 61627 are up to date; they are not read again.",
+    "[Running] The matches of league 17, season 52186 are up to date; they are not read again.",
+    "[Running] Checking which matches need details...",
+    "[Running] Fetching match details: league 17 (1 matches)…",
+    "[Completed] Finished"
+   ],
+   "matches_done": 1,
+   "matches_failed": 0,
+   "matches_total": 1,
+   "phases": [
+    "seasons",
+    "matches",
+    "details"
+   ],
+   "progress": 100,
+   "result": {
+    "breaker": null,
+    "details_done": 1,
+    "details_total": 1,
+    "failed": [],
+    "failed_count": 0,
+    "failed_listings": [],
+    "refresh_changed": 0,
+    "refreshed": 0,
+    "requests": {
+     "backoff_seconds": 0.0,
+     "budget_wait_seconds": 0.0,
+     "sent": 4
+    },
+    "schedule_empty_seasons": 0
+   },
+   "schedule_empty_seasons": 0,
+   "status": "Completed"
+  },
+  "requests": [
+   {
+    "concurrent": [
+     "async /event/9100002 200",
+     "async /event/9100002/lineups 200",
+     "async /event/9100002/pregame-form 404",
+     "async https://www.sofascore.com/ 200"
+    ]
+   }
+  ]
+ },
+ "third_run": {
+  "job": {
+   "circuit_breaker_triggered": false,
+   "log": [
+    "[Running] The season list of league 17 is up to date; it is not read again.",
+    "[Running] The matches of league 17, season 61627 are up to date; they are not read again.",
+    "[Running] The matches of league 17, season 52186 are up to date; they are not read again.",
+    "[Running] Checking which matches need details...",
+    "[Completed] Finished"
+   ],
+   "matches_done": 0,
+   "matches_failed": 0,
+   "matches_total": 0,
+   "phases": [
+    "seasons",
+    "matches",
+    "details"
+   ],
+   "progress": 100,
+   "result": {
+    "breaker": null,
+    "details_done": 0,
+    "details_total": 0,
+    "failed": [],
+    "failed_count": 0,
+    "failed_listings": [],
+    "refresh_changed": 0,
+    "refreshed": 0,
+    "requests": {
+     "backoff_seconds": 0.0,
+     "budget_wait_seconds": 0.0,
+     "sent": 0
+    },
+    "schedule_empty_seasons": 0
+   },
+   "schedule_empty_seasons": 0,
+   "status": "Completed"
+  },
+  "requests": []
+ }
+}

@@ -1,0 +1,7 @@
+# sofascore_scraper.store.StreamHead
+# kaynak: sofascore_scraper/store/streams.py
+@dataclass(frozen=True)
+class StreamHead:
+    stream_id: str
+    first_seq: int
+    last_seq: int

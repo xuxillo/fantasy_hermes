@@ -1,0 +1,109 @@
+{
+ "all_leagues": {
+  "argv": [
+   "sync"
+  ],
+  "exit_code": 3,
+  "files": {
+   "added": {
+    "logs/sofascore_scraper.log": "<binary>"
+   }
+  },
+  "request_layer_loaded": true,
+  "requests": [
+   {
+    "concurrent": [
+     "async /unique-tournament/17/seasons 403",
+     "async /unique-tournament/17/seasons 403",
+     "async /unique-tournament/17/seasons 403",
+     "async https://www.sofascore.com/ 403"
+    ]
+   }
+  ],
+  "sleeps": {
+   "request-layer": 2,
+   "sofascore_scraper.client.transport": 1
+  },
+  "stderr": [
+   "LOG INFO ConfigManager: 1 leagues loaded",
+   "LOG INFO ConfigManager: Configuration manager started: 1 leagues loaded (<SANDBOX>/config/leagues.txt)",
+   "LOG INFO Store: state.db migration applied: 0001_initial",
+   "LOG INFO Store: state.db migration applied: 0002_job_manager",
+   "LOG INFO SyncService: Refreshing season list for league 17...",
+   {
+    "concurrent": []
+   },
+   {
+    "concurrent": [
+     "LOG ERROR Listing: Season list of league 17 could not be fetched (403)",
+     "LOG WARNING Utils: 403 Forbidden (attempt 1/3): https://www.sofascore.com/api/v1/unique-tournament/17/seasons",
+     "LOG WARNING Utils: 403 Forbidden (attempt 2/3): https://www.sofascore.com/api/v1/unique-tournament/17/seasons",
+     "LOG WARNING Utils: 403 Forbidden (attempt 3/3): https://www.sofascore.com/api/v1/unique-tournament/17/seasons"
+    ]
+   },
+   "LOG INFO SyncService: The season list of league 17 could not be fetched (403).",
+   "LOG WARNING SyncService: No stored season list for league 17",
+   "LOG INFO SyncService: Checking which matches need details...",
+   "LOG INFO Details: Fetching match details for all leagues",
+   "1 season list(s) or schedule(s) could not be fetched; the job is partial (details in --json)."
+  ],
+  "stdout": [
+   "Download finished. Matches that needed details: 0 (0 fetched, 0 failed). Provisional records refreshed: 0 (0 changed)."
+  ]
+ },
+ "one_league": {
+  "argv": [
+   "sync",
+   "--tournament",
+   "17"
+  ],
+  "exit_code": 3,
+  "files": {
+   "added": {
+    "logs/sofascore_scraper.log": "<binary>"
+   }
+  },
+  "request_layer_loaded": true,
+  "requests": [
+   {
+    "concurrent": [
+     "async /unique-tournament/17/seasons 403",
+     "async /unique-tournament/17/seasons 403",
+     "async /unique-tournament/17/seasons 403",
+     "async https://www.sofascore.com/ 403"
+    ]
+   }
+  ],
+  "sleeps": {
+   "request-layer": 2,
+   "sofascore_scraper.client.transport": 1
+  },
+  "stderr": [
+   "LOG INFO ConfigManager: 1 leagues loaded",
+   "LOG INFO ConfigManager: Configuration manager started: 1 leagues loaded (<SANDBOX>/config/leagues.txt)",
+   "LOG INFO Store: state.db migration applied: 0001_initial",
+   "LOG INFO Store: state.db migration applied: 0002_job_manager",
+   "LOG INFO SyncService: Refreshing season list for league 17...",
+   {
+    "concurrent": []
+   },
+   {
+    "concurrent": [
+     "LOG ERROR Listing: Season list of league 17 could not be fetched (403)",
+     "LOG WARNING Utils: 403 Forbidden (attempt 1/3): https://www.sofascore.com/api/v1/unique-tournament/17/seasons",
+     "LOG WARNING Utils: 403 Forbidden (attempt 2/3): https://www.sofascore.com/api/v1/unique-tournament/17/seasons",
+     "LOG WARNING Utils: 403 Forbidden (attempt 3/3): https://www.sofascore.com/api/v1/unique-tournament/17/seasons"
+    ]
+   },
+   "LOG INFO SyncService: The season list of league 17 could not be fetched (403).",
+   "LOG WARNING SyncService: No stored season list for league 17",
+   "LOG INFO SyncService: Checking which matches need details...",
+   "LOG INFO Details: Fetching match details for league 17",
+   "LOG WARNING Details: League 17 has no listed matches",
+   "1 season list(s) or schedule(s) could not be fetched; the job is partial (details in --json)."
+  ],
+  "stdout": [
+   "Download finished. Matches that needed details: 0 (0 fetched, 0 failed). Provisional records refreshed: 0 (0 changed)."
+  ]
+ }
+}

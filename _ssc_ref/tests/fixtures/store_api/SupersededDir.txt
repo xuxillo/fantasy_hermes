@@ -1,0 +1,8 @@
+# sofascore_scraper.store.SupersededDir
+# kaynak: sofascore_scraper/store/indexer.py
+@dataclass(frozen=True)
+class SupersededDir:
+    event_id: int
+    path: str
+    winner: str
+    by: str

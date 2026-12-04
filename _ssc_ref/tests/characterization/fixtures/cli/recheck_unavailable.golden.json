@@ -1,0 +1,468 @@
+{
+ "all_then_download": {
+  "argv": [
+   "sync",
+   "--only",
+   "events",
+   "--recheck-unavailable",
+   "all"
+  ],
+  "exit_code": 0,
+  "files": {
+   "added": {
+    "data/v3/events/9/100/9100001/statistics.json.gz": "<binary>"
+   },
+   "changed": {
+    "data/v3/events/9/100/9100001/manifest.json": {
+     "created_at": "<volatile>",
+     "format": 1,
+     "id": 9100001,
+     "kind": "event",
+     "migrated_from": "match_details/17_Premier_League/season_Premier_League_24_25/9100001",
+     "observation": {
+      "change_ts": 1724507200,
+      "observed_at_utc": "<volatile>",
+      "status_regressed": false
+     },
+     "slices": {
+      "event": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 780,
+       "sha256": "ca89f835befb384777eadb15c4d287e7e6f4957fe615192c5a4c72844faa00b5",
+       "state": "ok"
+      },
+      "h2h": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 69,
+       "sha256": "654505662d16d7076f62b716d948a019724e08b9020499d3fb1f4d800b487868",
+       "state": "ok"
+      },
+      "incidents": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 91,
+       "sha256": "1ed2e41d02dbf9b3f20f26a25b99ed817baf7e8c2c51365be36f73026c4da06d",
+       "state": "ok"
+      },
+      "lineups": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 254,
+       "sha256": "b533a276a62d09db56ef85008035f97e92cccf6b13f783b84c7f9a1900660b94",
+       "state": "ok"
+      },
+      "pregame_form": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 172,
+       "sha256": "4e583cdf57eea39b346c5173bc94a631bd9ee19d7e2bf47bf940012e5b565c79",
+       "state": "ok"
+      },
+      "statistics": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 148,
+       "sha256": "182baedaaeb3bb71d3645e7641ed06700ac7663ec7f42ef3887175105333d7c2",
+       "state": "ok"
+      },
+      "team_streaks": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 70,
+       "sha256": "ed50a3695300f698cdffa9982e31cf2acdcc04d5b6b753de44a382765edc0feb",
+       "state": "ok"
+      }
+     },
+     "updated_at": "<volatile>"
+    },
+    "data/v3/events/9/100/9100002/manifest.json": {
+     "created_at": "<volatile>",
+     "format": 1,
+     "id": 9100002,
+     "kind": "event",
+     "observation": {
+      "change_ts": 1724514400,
+      "observed_at_utc": "<volatile>",
+      "status_regressed": false
+     },
+     "slices": {
+      "event": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 786,
+       "sha256": "b75cd28ffbf7eaa9822053e5a048d7f96a4a4cc7b431321dd2426d5c8aeeeaf5",
+       "state": "ok"
+      },
+      "h2h": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 69,
+       "sha256": "654505662d16d7076f62b716d948a019724e08b9020499d3fb1f4d800b487868",
+       "state": "ok"
+      },
+      "incidents": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 91,
+       "sha256": "1ed2e41d02dbf9b3f20f26a25b99ed817baf7e8c2c51365be36f73026c4da06d",
+       "state": "ok"
+      },
+      "lineups": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "empty": {
+        "at": "<volatile>",
+        "count": 1,
+        "reason": "empty",
+        "unverified": 0
+       },
+       "fetched_at": "<volatile>",
+       "raw_bytes": 63,
+       "sha256": "2423c1273b903ecd635ea4745c2ca9f82934e973201435661e529a339ac74192",
+       "state": "empty"
+      },
+      "pregame_form": {
+       "checked_at": "<volatile>",
+       "empty": {
+        "at": "<volatile>",
+        "count": 1,
+        "reason": "404",
+        "unverified": 0
+       },
+       "state": "empty"
+      },
+      "statistics": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 148,
+       "sha256": "96301d33d5be21d4ded1d3c78c07f321e4286c94e3eeb1f9aaf628f37a6cb896",
+       "state": "ok"
+      },
+      "team_streaks": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 70,
+       "sha256": "ed50a3695300f698cdffa9982e31cf2acdcc04d5b6b753de44a382765edc0feb",
+       "state": "ok"
+      }
+     },
+     "updated_at": "<volatile>"
+    }
+   }
+  },
+  "request_layer_loaded": true,
+  "requests": [
+   {
+    "concurrent": [
+     "async /event/9100001 200",
+     "async /event/9100001/statistics 200",
+     "async /event/9100002 200",
+     "async /event/9100002/lineups 200",
+     "async /event/9100002/pregame-form 404",
+     "async https://www.sofascore.com/ 200"
+    ]
+   }
+  ],
+  "sleeps": {
+   "request-layer": 4,
+   "sofascore_scraper.client.transport": 1
+  },
+  "stderr": [
+   "LOG INFO ConfigManager: 1 leagues loaded",
+   "LOG INFO ConfigManager: Configuration manager started: 1 leagues loaded (<SANDBOX>/config/leagues.txt)",
+   "LOG INFO MaintenanceService: Unavailable markers rechecked: league_id=None include_confirmed=True matches=1 slices=2 scanned=1",
+   "LOG INFO SyncService: Checking which matches need details...",
+   "LOG INFO Details: Fetching match details for all leagues",
+   "LOG INFO Details: League 17_Premier_League: 4 match ids",
+   "LOG INFO SyncService: Fetching match details: league all (2 matches)…",
+   "LOG INFO Details: Details will be fetched for 2 matches",
+   {
+    "concurrent": []
+   },
+   {
+    "concurrent": [
+     "LOG INFO FetchPipeline: Match 9100001 stored (1 files written)",
+     "LOG INFO FetchPipeline: Match 9100002 stored (0 files written)"
+    ]
+   },
+   "LOG INFO Details: Done: 2/2 matches (100.0%) processed successfully",
+   "Re-check: 2 \"slice not available\" markers reopened in 1 matches (1 matches with markers scanned). They will be requested again on the next download."
+  ],
+  "stdout": [
+   "Download finished. Matches that needed details: 2 (2 fetched, 0 failed). Provisional records refreshed: 0 (0 changed)."
+  ]
+ },
+ "default": {
+  "argv": [
+   "data",
+   "recheck-unavailable"
+  ],
+  "exit_code": 0,
+  "files": {
+   "added": {
+    "data/v3/events/9/100/9100001/event.json.gz": "<binary>",
+    "data/v3/events/9/100/9100001/h2h.json.gz": "<binary>",
+    "data/v3/events/9/100/9100001/incidents.json.gz": "<binary>",
+    "data/v3/events/9/100/9100001/lineups.json.gz": "<binary>",
+    "data/v3/events/9/100/9100001/manifest.json": {
+     "created_at": "<volatile>",
+     "format": 1,
+     "id": 9100001,
+     "kind": "event",
+     "migrated_from": "match_details/17_Premier_League/season_Premier_League_24_25/9100001",
+     "slices": {
+      "event": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 780,
+       "sha256": "ca89f835befb384777eadb15c4d287e7e6f4957fe615192c5a4c72844faa00b5",
+       "state": "ok"
+      },
+      "h2h": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 69,
+       "sha256": "654505662d16d7076f62b716d948a019724e08b9020499d3fb1f4d800b487868",
+       "state": "ok"
+      },
+      "incidents": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 91,
+       "sha256": "1ed2e41d02dbf9b3f20f26a25b99ed817baf7e8c2c51365be36f73026c4da06d",
+       "state": "ok"
+      },
+      "lineups": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 254,
+       "sha256": "b533a276a62d09db56ef85008035f97e92cccf6b13f783b84c7f9a1900660b94",
+       "state": "ok"
+      },
+      "pregame_form": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 172,
+       "sha256": "4e583cdf57eea39b346c5173bc94a631bd9ee19d7e2bf47bf940012e5b565c79",
+       "state": "ok"
+      },
+      "team_streaks": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 70,
+       "sha256": "ed50a3695300f698cdffa9982e31cf2acdcc04d5b6b753de44a382765edc0feb",
+       "state": "ok"
+      }
+     },
+     "updated_at": "<volatile>"
+    },
+    "data/v3/events/9/100/9100001/pregame_form.json.gz": "<binary>",
+    "data/v3/events/9/100/9100001/team_streaks.json.gz": "<binary>",
+    "logs/sofascore_scraper.log": "<binary>"
+   }
+  },
+  "request_layer_loaded": true,
+  "requests": [],
+  "sleeps": {},
+  "stderr": [
+   "LOG INFO ConfigManager: 1 leagues loaded",
+   "LOG INFO ConfigManager: Configuration manager started: 1 leagues loaded (<SANDBOX>/config/leagues.txt)",
+   "LOG INFO MaintenanceService: Unavailable markers rechecked: league_id=None include_confirmed=False matches=1 slices=1 scanned=2"
+  ],
+  "stdout": [
+   "Re-check: 1 \"slice not available\" markers reopened in 1 matches (2 matches with markers scanned). They will be requested again on the next download."
+  ]
+ },
+ "default_again": {
+  "argv": [
+   "data",
+   "recheck-unavailable",
+   "--tournament",
+   "17"
+  ],
+  "exit_code": 0,
+  "files": {},
+  "request_layer_loaded": true,
+  "requests": [],
+  "sleeps": {},
+  "stderr": [
+   "LOG INFO ConfigManager: 1 leagues loaded",
+   "LOG INFO ConfigManager: Configuration manager started: 1 leagues loaded (<SANDBOX>/config/leagues.txt)",
+   "LOG INFO MaintenanceService: Unavailable markers rechecked: league_id=17 include_confirmed=False matches=0 slices=0 scanned=1"
+  ],
+  "stdout": [
+   "Re-check: 0 \"slice not available\" markers reopened in 0 matches (1 matches with markers scanned). They will be requested again on the next download."
+  ]
+ },
+ "details_run_confirms_markers": {
+  "argv": [
+   "sync",
+   "--only",
+   "events"
+  ],
+  "exit_code": 0,
+  "files": {
+   "added": {
+    "logs/sofascore_scraper.log": "<binary>"
+   },
+   "changed": {
+    "data/v3/events/9/100/9100002/manifest.json": {
+     "created_at": "<volatile>",
+     "format": 1,
+     "id": 9100002,
+     "kind": "event",
+     "observation": {
+      "change_ts": 1724514400,
+      "observed_at_utc": "<volatile>",
+      "status_regressed": false
+     },
+     "slices": {
+      "event": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 786,
+       "sha256": "b75cd28ffbf7eaa9822053e5a048d7f96a4a4cc7b431321dd2426d5c8aeeeaf5",
+       "state": "ok"
+      },
+      "h2h": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 69,
+       "sha256": "654505662d16d7076f62b716d948a019724e08b9020499d3fb1f4d800b487868",
+       "state": "ok"
+      },
+      "incidents": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 91,
+       "sha256": "1ed2e41d02dbf9b3f20f26a25b99ed817baf7e8c2c51365be36f73026c4da06d",
+       "state": "ok"
+      },
+      "lineups": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "empty": {
+        "at": "<volatile>",
+        "count": 2,
+        "reason": "empty",
+        "unverified": 0
+       },
+       "fetched_at": "<volatile>",
+       "raw_bytes": 63,
+       "sha256": "2423c1273b903ecd635ea4745c2ca9f82934e973201435661e529a339ac74192",
+       "state": "empty"
+      },
+      "pregame_form": {
+       "checked_at": "<volatile>",
+       "empty": {
+        "at": "<volatile>",
+        "count": 2,
+        "reason": "404",
+        "unverified": 0
+       },
+       "state": "empty"
+      },
+      "statistics": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 148,
+       "sha256": "96301d33d5be21d4ded1d3c78c07f321e4286c94e3eeb1f9aaf628f37a6cb896",
+       "state": "ok"
+      },
+      "team_streaks": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 70,
+       "sha256": "ed50a3695300f698cdffa9982e31cf2acdcc04d5b6b753de44a382765edc0feb",
+       "state": "ok"
+      }
+     },
+     "updated_at": "<volatile>"
+    }
+   }
+  },
+  "request_layer_loaded": true,
+  "requests": [
+   {
+    "concurrent": [
+     "async /event/9100002 200",
+     "async /event/9100002/lineups 200",
+     "async /event/9100002/pregame-form 404",
+     "async https://www.sofascore.com/ 200"
+    ]
+   }
+  ],
+  "sleeps": {
+   "request-layer": 2,
+   "sofascore_scraper.client.transport": 1
+  },
+  "stderr": [
+   "LOG INFO ConfigManager: 1 leagues loaded",
+   "LOG INFO ConfigManager: Configuration manager started: 1 leagues loaded (<SANDBOX>/config/leagues.txt)",
+   "LOG INFO SyncService: Checking which matches need details...",
+   "LOG INFO Details: Fetching match details for all leagues",
+   "LOG INFO Details: League 17_Premier_League: 4 match ids",
+   "LOG INFO SyncService: Fetching match details: league all (1 matches)…",
+   "LOG INFO Details: Details will be fetched for 1 matches",
+   {
+    "concurrent": []
+   },
+   {
+    "concurrent": [
+     "LOG INFO FetchPipeline: Match 9100002 stored (0 files written)"
+    ]
+   },
+   "LOG INFO Details: Done: 1/1 matches (100.0%) processed successfully"
+  ],
+  "stdout": [
+   "Download finished. Matches that needed details: 1 (1 fetched, 0 failed). Provisional records refreshed: 0 (0 changed)."
+  ]
+ },
+ "other_league": {
+  "argv": [
+   "data",
+   "recheck-unavailable",
+   "--all",
+   "--tournament",
+   "8"
+  ],
+  "exit_code": 0,
+  "files": {},
+  "request_layer_loaded": true,
+  "requests": [],
+  "sleeps": {},
+  "stderr": [
+   "LOG INFO ConfigManager: 1 leagues loaded",
+   "LOG INFO ConfigManager: Configuration manager started: 1 leagues loaded (<SANDBOX>/config/leagues.txt)",
+   "LOG INFO MaintenanceService: Unavailable markers rechecked: league_id=8 include_confirmed=True matches=0 slices=0 scanned=0"
+  ],
+  "stdout": [
+   "Re-check: 0 \"slice not available\" markers reopened in 0 matches (0 matches with markers scanned). They will be requested again on the next download."
+  ]
+ }
+}

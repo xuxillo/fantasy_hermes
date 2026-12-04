@@ -1,0 +1,743 @@
+.page {
+
+  min-height: 100vh;
+
+  background: #eaf6e7;
+
+  padding: 24px;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+
+
+/* CABECERA */
+
+
+.header {
+
+  text-align: center;
+
+  margin-bottom: 25px;
+
+}
+
+
+.header h1 {
+
+  color: #214122;
+
+  font-size: 2.2rem;
+
+  margin-bottom: 8px;
+
+}
+
+
+.header p {
+
+  color: #667566;
+
+}
+
+
+
+
+
+
+/* RESUMEN ECONÓMICO */
+
+.finance{
+
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px;
+  margin-bottom:25px;
+
+}
+
+.financeCard{
+
+  background:white;
+  border-radius:18px;
+  padding:18px;
+  text-align:center;
+  box-shadow:0 3px 10px rgba(0,0,0,.08);
+
+}
+
+.financeWide{
+
+  grid-column:1 / -1;
+
+  background:white;
+  border-radius:18px;
+  padding:20px;
+  text-align:center;
+  box-shadow:0 3px 10px rgba(0,0,0,.08);
+
+}
+
+.finance span{
+
+  display:block;
+  color:#687568;
+  margin-bottom:10px;
+  font-size:.9rem;
+
+}
+
+.finance strong{
+
+  font-size:1.25rem;
+
+}
+
+.green{
+
+  color:#2e7d32;
+
+}
+
+.red{
+
+  color:#c62828;
+
+}
+
+
+
+/* BUSCADOR */
+
+.searchBlock{
+
+  background:white;
+  border-radius:22px;
+  padding:18px;
+  margin-bottom:24px;
+  box-shadow:0 3px 10px rgba(0,0,0,.08);
+
+}
+
+.searchBlock input{
+
+  width:100%;
+  padding:16px;
+  border:none;
+  background:#f5f5f5;
+  border-radius:16px;
+  font-size:1rem;
+  margin-bottom:16px;
+
+}
+
+
+
+/* FILTROS */
+
+.filters{
+
+  display:flex;
+  gap:12px;
+
+}
+
+.filterSelect, .filterInput {
+  flex: 1;
+  border: none;
+  border-radius: 14px;
+  padding: 14px;
+  background: #eaf6e7;
+  color: #214122;
+  font-weight: 700;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.filterSelect:focus, .filterInput:focus {
+  outline: 2px solid #43a047;
+}
+
+.filters button{
+
+}
+
+/* AVISOS */
+
+.alerts{
+
+  margin-bottom:25px;
+
+}
+
+.alertCard{
+
+  background:#43a047;
+  color:white;
+  padding:16px;
+  border-radius:18px;
+  font-weight:700;
+
+}
+/* =========================
+   MERCADO
+========================= */
+
+.marketSection{
+
+  margin-bottom:35px;
+
+}
+
+.marketSection h2{
+
+  color:#214122;
+  margin-bottom:18px;
+
+}
+
+.marketList{
+
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+
+}
+
+.marketRow{
+
+  background:white;
+  border-radius:18px;
+  padding:14px 18px;
+
+  display:grid;
+  grid-template-columns:52px 1fr 60px 110px 130px;
+
+  align-items:center;
+  gap:12px;
+
+  box-shadow:0 3px 10px rgba(0,0,0,.08);
+
+}
+
+.clubBadge{
+
+  width:38px;
+  height:38px;
+
+  border-radius:50%;
+
+  background:#eaf6e7;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  font-size:1.2rem;
+
+}
+
+/* Foto de jugador + escudo de club superpuesto en la esquina. */
+.playerMedia{
+
+  position:relative;
+  width:48px;
+  height:48px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+}
+
+.crestChip{
+
+  position:absolute;
+  bottom:-3px;
+  right:-3px;
+
+}
+
+.playerName{
+
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  line-height:1.25;
+
+}
+
+.playerName strong{
+
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+
+}
+
+.playerClub{
+
+  font-size:.78rem;
+  color:#8a9a8a;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+
+}
+
+/* Fila de "Mi actividad": incluye los botones modificar/cancelar. */
+.myBidRow{
+
+  background:white;
+  border-radius:18px;
+  padding:14px 18px;
+
+  display:grid;
+  grid-template-columns:52px 1fr 56px 110px auto;
+
+  align-items:center;
+  gap:12px;
+
+  box-shadow:0 3px 10px rgba(0,0,0,.08);
+
+}
+
+.bidActions{
+
+  display:flex;
+  flex-direction:column;
+  align-items:flex-end;
+  gap:6px;
+
+}
+
+.bidActionButtons{
+
+  display:flex;
+  gap:8px;
+
+}
+
+.modifyButton{
+
+  border:none;
+  background:#1d6fb8;
+  color:#fff;
+  padding:8px 12px;
+  border-radius:10px;
+  font-weight:700;
+  font-size:.85rem;
+  cursor:pointer;
+
+}
+
+.modifyButton:hover{
+
+  background:#155a99;
+
+}
+
+.cancelButton{
+
+  border:none;
+  background:#c62828;
+  color:#fff;
+  padding:8px 12px;
+  border-radius:10px;
+  font-weight:700;
+  font-size:.85rem;
+  cursor:pointer;
+
+}
+
+.cancelButton:hover{
+
+  background:#a01f1f;
+
+}
+
+.marketRow strong{
+
+  color:#214122;
+
+}
+
+.marketRow span{
+
+  text-align:center;
+
+  color:#687568;
+
+}
+
+.offerButton{
+
+  border:none;
+
+  background:#43a047;
+
+  color:white;
+
+  padding:10px 14px;
+
+  border-radius:12px;
+
+  font-weight:700;
+
+  cursor:pointer;
+
+}
+
+
+
+/* =========================
+   OFERTAS Y ACTIVIDAD
+========================= */
+
+.userOffers,
+.activity{
+
+  margin-bottom:35px;
+
+}
+
+.userOffers h2,
+.activity h2{
+
+  color:#214122;
+  margin-bottom:15px;
+
+}
+
+.emptyBox{
+
+  background:white;
+
+  border-radius:18px;
+
+  padding:35px;
+
+  text-align:center;
+
+  color:#7a867a;
+
+  box-shadow:0 3px 10px rgba(0,0,0,.08);
+
+}
+
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width:900px){
+
+  .finance{
+
+    grid-template-columns:1fr;
+
+  }
+
+  .financeWide{
+
+    grid-column:auto;
+
+  }
+
+  .filters{
+
+    flex-direction:column;
+
+  }
+
+  .marketRow{
+
+    grid-template-columns:40px 1fr;
+
+    row-gap:8px;
+
+  }
+
+  .offerButton{
+
+    grid-column:1 / -1;
+
+  }
+
+}
+
+/* MODAL PUJA */
+.bidDialog {
+  border: none;
+  border-radius: 20px;
+  padding: 0;
+  max-width: 420px;
+  width: 90%;
+  box-shadow: 0 10px 40px rgba(0,0,0,.2);
+  background: white;
+}
+
+.bidDialog::backdrop {
+  background: rgba(0,0,0,.4);
+}
+
+.bidDialog form {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.bidDialog h3 {
+  margin: 0;
+  color: #214122;
+  font-size: 1.2rem;
+}
+
+.bidDialog p {
+  margin: 0;
+  color: #687568;
+  font-size: 0.9rem;
+}
+
+.bidDialog label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.9rem;
+  color: #214122;
+}
+
+.bidDialog input[type="number"] {
+  padding: 14px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.bidDialog input[type="number"]:focus {
+  outline: none;
+  border-color: #43a047;
+}
+
+.hint {
+  font-size: 0.75rem;
+  color: #7a867a;
+}
+
+.error {
+  margin: 0;
+  color: #c62828;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.dialogActions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+.dialogActions button {
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+.dialogActions button[value="cancel"] {
+  background: #e0e0e0;
+  color: #444;
+}
+
+.dialogActions button[value="default"] {
+  background: #43a047;
+  color: white;
+}
+
+.dialogActions button[value="default"]:disabled {
+  background: #a5d6a7;
+  cursor: not-allowed;
+}
+
+/* =========================
+   VENTANA (overlay centrado, estilo del juego)
+========================= */
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 45, 21, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+  animation: overlayFade 0.15s ease;
+}
+
+.modalCard {
+  width: 100%;
+  max-width: 440px;
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 26px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  animation: cardPop 0.18s ease;
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.modalTitle {
+  margin: 0 0 4px 0;
+  color: #214122;
+  font-size: 1.3rem;
+}
+
+.modalSubtitle {
+  margin: 0;
+  color: #687568;
+  font-size: 0.9rem;
+}
+
+.modalClose {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: #eaf6e7;
+  color: #214122;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.modalClose:hover {
+  background: #d7ebd2;
+}
+
+.modalField {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.modalField label {
+  color: #214122;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.modalField input {
+  padding: 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 14px;
+  font-size: 1.1rem;
+  font-family: inherit;
+  font-weight: 700;
+  color: #214122;
+}
+
+.modalField input:focus {
+  outline: none;
+  border-color: #43a047;
+}
+
+.modalRange {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: #7a867a;
+}
+
+.modalRange b {
+  color: #214122;
+}
+
+.modalWarning {
+  background: #fff4e5;
+  border: 2px solid #ffcc80;
+  color: #8a5a00;
+  border-radius: 14px;
+  padding: 16px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.modalActions {
+  display: flex;
+  gap: 12px;
+}
+
+.modalActions button {
+  flex: 1;
+  padding: 15px;
+  border: none;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btnCancel {
+  background: #eef2ee;
+  color: #3a4a3a;
+}
+
+.btnCancel:hover {
+  background: #e2e8e2;
+}
+
+.btnPrimary {
+  background: #43a047;
+  color: #ffffff;
+}
+
+.btnPrimary:hover:not(:disabled) {
+  background: #388e3c;
+}
+
+.btnPrimary:disabled {
+  background: #c8e6c9;
+  color: #eaf6e7;
+  cursor: not-allowed;
+}
+
+@keyframes overlayFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes cardPop {
+  from { opacity: 0; transform: translateY(14px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Estado de la puja en "Mi actividad" */
+.bidStatus {
+  color: #7a867a;
+  font-size: 0.85rem;
+  text-align: right;
+}
+
+.bidLeader {
+  color: #2e7d32;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-align: right;
+}

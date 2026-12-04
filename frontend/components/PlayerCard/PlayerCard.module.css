@@ -1,0 +1,318 @@
+.card {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: min(700px, calc(100% - 32px));
+  max-height: 85vh;
+overflow-y: auto;
+
+  background: white;
+  border-radius: 20px;
+  padding: 24px;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+
+  z-index: 1000;
+}
+.cardHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.playerIdentity {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.playerPhoto {
+  width: 120px;
+  height: 120px;
+
+  border-radius: 50%;
+
+  background: #eaf6e7;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 1.8rem;
+  flex-shrink: 0;
+}
+.playerClub {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-right: 4px;
+}
+
+.clubShield {
+  width: 56px;
+  height: 56px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 2rem;
+}
+
+.playerMainInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+.playerMainInfo h2 {
+  margin: 0;
+  font-size: 1.7rem;
+  line-height: 1.1;
+}
+
+.playerMainInfo p {
+  margin: 6px 0 12px;
+  color: #666;
+}
+
+.playerStats {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.playerStats strong {
+  font-size: 1rem;
+}
+.marketInfo {
+  margin-top: 18px;
+  padding: 18px;
+
+  border-radius: 16px;
+  background: #f8f8f8;
+}
+
+.marketInfo h4 {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+}
+
+.marketCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+
+  padding: 12px;
+
+  border-radius: 12px;
+  background: #f6faf5;
+  border: 1px solid #eaf6e7;
+}
+
+.marketDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.marketDetails strong {
+  font-size: 0.9rem;
+}
+
+.marketDetails span {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.marketCard button {
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.statusList {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 16px;
+}
+
+.statusList p {
+  margin: 0;
+}
+.performance {
+  margin-top: 18px;
+  padding: 18px;
+
+  border-radius: 16px;
+  background: #f8f8f8;
+}
+
+.performance h4 {
+  margin: 0 0 14px;
+  font-size: 1.05rem;
+}
+
+.performanceList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.performanceList > div {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  padding: 12px;
+
+  border-radius: 12px;
+  background: #f6faf5;
+  border: 1px solid #eaf6e7;
+}
+
+.performanceList strong {
+  font-size: 0.9rem;
+}
+
+.performanceList span {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.performanceList b {
+  font-size: 1.2rem;
+  margin-top: 4px;
+}
+
+.performanceList small {
+  color: #777;
+  font-size: 0.8rem;
+}
+.valueEvolution {
+  margin-top: 18px;
+  padding: 18px;
+
+  border-radius: 16px;
+  background: #f8f8f8;
+}
+
+.valueEvolution h4 {
+  margin: 0 0 14px;
+  font-size: 1.05rem;
+}
+
+.valueList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.valueList > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+
+  padding: 12px;
+
+  border-radius: 12px;
+  background: #f6faf5;
+  border: 1px solid #eaf6e7;
+}
+
+.valueList strong {
+  font-size: 0.9rem;
+}
+
+.valueList span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-size: 0.95rem;
+}
+
+.valueList em {
+  font-style: normal;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+.valueUp {
+  color: #218838;
+  font-style: normal;
+  margin-left: 8px;
+}
+
+.valueDown {
+  color: #c82333;
+  font-style: normal;
+  margin-left: 8px;
+}
+.cardHeader > button {
+  width: 36px;
+  height: 36px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #eaf6e7;
+  color: #555;
+
+  font-size: 1.3rem;
+  font-weight: 600;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.cardHeader > button:hover {
+  background: #d8efd3;
+  color: #222;
+}
+.playerStatus {
+  margin-top: 18px;
+  padding: 18px;
+
+  border-radius: 16px;
+  background: #f8f8f8;
+}
+
+.playerStatus h4 {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+}
+
+.mainStatus {
+  padding: 10px 12px;
+
+  border-radius: 12px;
+  background: #eaf6e7;
+
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+}
+
+.statusList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.statusList p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #555;
+}

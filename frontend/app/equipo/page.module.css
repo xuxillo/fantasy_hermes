@@ -1,0 +1,717 @@
+.page {
+
+  min-height: 100vh;
+
+  background: #eaf6e7;
+
+  padding: 24px;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+
+
+
+
+
+/* CABECERA */
+
+
+.header {
+
+  text-align: center;
+
+  margin-bottom: 25px;
+
+}
+
+
+.header h1 {
+
+  color: #214122;
+
+  font-size: 2.2rem;
+
+  margin-bottom: 8px;
+
+}
+
+
+.header p {
+
+  color: #667566;
+
+}
+
+
+
+
+
+
+
+
+/* CONTROLES */
+
+
+.controls {
+
+  display: flex;
+
+  gap: 15px;
+
+  margin-bottom: 25px;
+
+}
+
+
+/* Grupos "etiqueta mini + selector" con el estilo del juego:
+   blanco, verde #214122, esquinas 18px, negrita (hereda la Arial de .page) */
+.controlField {
+
+  flex: 1;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 6px;
+
+}
+
+
+.controlLabel {
+
+  font-size: 0.7rem;
+
+  font-weight: 800;
+
+  letter-spacing: 0.6px;
+
+  text-transform: uppercase;
+
+  color: #667566;
+
+}
+
+
+.controlField select {
+
+  appearance: none;
+
+  -webkit-appearance: none;
+
+  width: 100%;
+
+  background-color: white;
+
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23214122' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+
+  background-repeat: no-repeat;
+
+  background-position: right 18px center;
+
+  border: 2px solid #b1cbaa;
+
+  border-radius: 18px;
+
+  padding: 13px 44px 13px 18px;
+
+  font-family: inherit;
+
+  font-size: 1rem;
+
+  font-weight: bold;
+
+  color: #214122;
+
+  cursor: pointer;
+
+  box-shadow: 0 2px 6px rgba(33, 65, 34, 0.08);
+
+}
+
+
+.controlField select:hover:not(:disabled) {
+
+  border-color: #43a047;
+
+}
+
+
+.controlField select:focus {
+
+  outline: none;
+
+  border-color: #43a047;
+
+  box-shadow: 0 0 0 3px rgba(67, 160, 71, 0.25);
+
+}
+
+
+.controlField select:disabled {
+
+  opacity: 0.6;
+
+  cursor: default;
+
+}
+
+
+.saving {
+
+  align-self: flex-end;
+
+  font-weight: bold;
+
+  color: #2e7d32;
+
+}
+
+
+
+
+
+/* LAYOUT ESTADIO */
+
+
+.stadiumLayout {
+
+  display: flex;
+
+  gap: 20px;
+
+  align-items: stretch;
+
+}
+
+
+
+
+
+/* CAMPO */
+
+
+.stadium {
+
+  flex: 1;
+
+}
+
+
+/* =========================
+   GRADAS
+========================= */
+
+
+.stands {
+
+  width: 220px;
+
+  background: #cfe2ca;
+
+  border-radius: 30px;
+
+  padding: 15px;
+
+  border: 3px solid #b1cbaa;
+
+}
+
+
+
+.stands h2 {
+
+  text-align: center;
+
+  color: #214122;
+
+  margin-bottom: 15px;
+
+}
+
+
+
+.standList {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+
+}
+
+
+
+.standPlayer {
+
+  background: rgba(255,255,255,.7);
+
+  border-radius: 12px;
+
+  padding: 8px;
+
+  font-size: .8rem;
+
+  color: #385338;
+
+}
+
+.benchCaptain {
+  background: #fff3e0;
+}
+
+.captainBadge {
+  color: #43a047;
+  font-weight: bold;
+}
+
+
+
+
+
+/* =========================
+   BANQUILLO
+========================= */
+
+
+.bench {
+
+  background: white;
+
+  margin-top: 25px;
+
+  border-radius: 25px;
+
+  padding: 20px;
+
+}
+
+
+
+.bench h2 {
+
+  text-align: center;
+
+  color: #214122;
+
+}
+
+
+
+.benchList {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: 18px;
+
+}
+
+
+
+.benchList div {
+
+  width: 70px;
+
+  height: 55px;
+
+  background: #eaf6e7;
+
+  border-radius: 15px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  color: #43a047;
+
+  font-size: 1.5rem;
+
+  font-weight: bold;
+
+}
+
+.benchList button {
+
+  width: 118px;
+
+  background: #eaf6e7;
+
+  border: none;
+
+  border-radius: 15px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: flex-start;
+
+  gap: 4px;
+
+  padding: 10px 6px;
+
+  cursor: pointer;
+
+}
+
+.benchList button .benchName {
+
+  width: 100%;
+
+  font-size: 0.68rem;
+
+  font-weight: 700;
+
+  color: #214122;
+
+  white-space: nowrap;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+
+}
+
+.benchList button .benchPosition {
+
+  font-size: 0.6rem;
+
+  color: #647264;
+
+}
+
+/* Foto de jugador con escudo del club en la esquina inferior derecha.
+   Se usa en el banquillo y en la grada. */
+.playerPhotoWrap {
+
+  position: relative;
+
+  display: inline-flex;
+
+  flex-shrink: 0;
+
+}
+
+.cornerShield {
+
+  position: absolute;
+
+  right: -4px;
+
+  bottom: -4px;
+
+  width: 16px;
+
+  height: 16px;
+
+  border-radius: 50%;
+
+  background: white;
+
+  border: 1.5px solid white;
+
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+
+  object-fit: contain;
+
+  overflow: hidden;
+
+  z-index: 2;
+
+}
+
+.benchList button:disabled {
+
+  cursor: default;
+
+}
+
+
+
+
+
+/* =========================
+   PLANTILLA
+========================= */
+
+
+.squad {
+
+  margin-top: 35px;
+
+}
+
+
+
+.squad h2 {
+
+  text-align: center;
+
+  color: #214122;
+
+}
+
+
+
+
+
+.playerGroup {
+
+  margin-bottom: 30px;
+
+}
+
+
+
+.playerGroup h3 {
+
+  color: #43a047;
+
+  border-bottom: 2px solid #43a047;
+
+  padding-bottom: 8px;
+
+}
+
+
+
+
+
+.playerRow {
+
+  background: white;
+
+  border: none;
+font: inherit;
+color: inherit;
+text-align: left;
+cursor: pointer;
+width: 100%;
+
+  border-radius: 15px;
+
+  padding: 12px 18px;
+
+  margin-bottom: 10px;
+
+  display: grid;
+
+  grid-template-columns: 50px 1fr 60px 90px 90px 80px;
+
+  align-items: center;
+
+  gap: 10px;
+
+  box-shadow: 0 3px 10px rgba(0,0,0,.08);
+
+}
+
+/* Foto de jugador + escudo de club superpuesto (filas de plantilla). */
+.playerMedia {
+
+  position: relative;
+
+  width: 40px;
+
+  height: 40px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+}
+
+.crestChip {
+
+  position: absolute;
+
+  bottom: -3px;
+
+  right: -3px;
+
+}
+
+.standName {
+
+  margin-left: 8px;
+
+  align-self: center;
+
+}
+
+
+
+.club {
+
+  width: 35px;
+
+  height: 35px;
+
+  border-radius: 50%;
+
+  background: #eaf6e7;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+}
+
+
+
+
+
+.playerRow span {
+
+  color: #647264;
+
+  font-size: .9rem;
+
+  text-align: center;
+
+}
+
+/* Estado breve del jugador en la fila de plantilla (Canon §9 Equipo). */
+.rowStatus {
+
+  font-size: .8rem;
+
+  font-weight: 600;
+
+  letter-spacing: .02em;
+
+  color: #55795a;
+
+}
+
+
+
+
+
+/* =========================
+   CAMBIOS ENTRE ZONAS
+   (once / banquillo / grada)
+========================= */
+
+/* Aviso superior mientras hay un cambio en curso */
+.swapHint {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: #214122;
+  color: #fff;
+  border-radius: 14px;
+  padding: 10px 16px;
+  margin-bottom: 18px;
+  font-size: 0.9rem;
+  box-shadow: 0 3px 10px rgba(33, 65, 34, 0.25);
+}
+
+.swapHint strong {
+  color: #ffd54f;
+}
+
+.swapCancel {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
+  border-radius: 12px;
+  padding: 6px 14px;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.swapCancel:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.swapCancel:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+/* Jugador seleccionado como origen del cambio (banquillo/grada) */
+.zoneSelected {
+  outline: 2px solid #2e7d32;
+  outline-offset: 1px;
+}
+
+/* Destino válido iluminado: pulso verde (misma idea que los chips del campo) */
+.zoneTarget {
+  outline: 3px solid #43a047;
+  outline-offset: 1px;
+  animation: zonePulse 1.1s ease-in-out infinite;
+}
+
+@keyframes zonePulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(67, 160, 71, 0); }
+  50% { box-shadow: 0 0 14px 4px rgba(67, 160, 71, 0.55); }
+}
+
+/* Lo que no es opción válida se atenúa durante un cambio en curso */
+.zoneDimmed {
+  opacity: 0.45;
+  filter: saturate(0.6);
+  cursor: default;
+}
+
+/* La grada también se gestiona pulsando */
+.standPlayer {
+  cursor: pointer;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+
+@media (max-width: 900px) {
+
+
+  .stadiumLayout {
+
+    flex-direction: column;
+
+  }
+
+
+  .stands {
+
+    width: auto;
+
+  }
+
+
+  .pitch {
+
+    min-height: 420px;
+
+  }
+
+
+  .playerRow {
+
+    grid-template-columns: 40px 1fr;
+
+  }
+
+
+}

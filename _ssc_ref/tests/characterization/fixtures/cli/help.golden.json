@@ -1,0 +1,26 @@
+{
+ "exit_code": 0,
+ "files": {},
+ "options": [
+  "--config",
+  "--data-dir",
+  "--delete-legacy",
+  "--dry-run",
+  "--help",
+  "--ignore-breaker",
+  "--json",
+  "--lang",
+  "--log-format",
+  "--log-level",
+  "--no-color",
+  "--out",
+  "--output",
+  "--progress",
+  "--quiet",
+  "--rate",
+  "--tournament",
+  "--verbose",
+  "--version",
+  "--wait"
+ ]
+}

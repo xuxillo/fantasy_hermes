@@ -1,0 +1,402 @@
+{
+ "all_leagues": {
+  "argv": [
+   "sync"
+  ],
+  "exit_code": 4,
+  "files": {
+   "added": {
+    "data/v3/tournaments/17/manifest.json": {
+     "created_at": "<volatile>",
+     "format": 1,
+     "id": 17,
+     "kind": "tournament",
+     "slices": {
+      "seasons": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 129,
+       "sha256": "ee74fb0914ac8a2fe995d578a3ecc0e0e4d27d14fbfba7ed2f3de9300366ae5a",
+       "state": "ok"
+      }
+     },
+     "updated_at": "<volatile>"
+    },
+    "data/v3/tournaments/17/seasons.json.gz": "<binary>",
+    "data/v3/tournaments/17/seasons/52186/manifest.json": {
+     "created_at": "<volatile>",
+     "format": 1,
+     "id": 52186,
+     "kind": "season",
+     "slices": {
+      "schedule/last_0": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "meta": {
+        "filtered": true
+       },
+       "raw_bytes": 832,
+       "sha256": "f682222c30aa64d24ec3eacf5eae722f91845db4617d649857377ee9f1ce3711",
+       "state": "ok"
+      }
+     },
+     "updated_at": "<volatile>"
+    },
+    "data/v3/tournaments/17/seasons/52186/schedule/last_0.json.gz": "<binary>",
+    "data/v3/tournaments/17/seasons/61627/manifest.json": {
+     "created_at": "<volatile>",
+     "format": 1,
+     "id": 61627,
+     "kind": "season",
+     "slices": {
+      "schedule/round_1": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "meta": {
+        "complete": true
+       },
+       "raw_bytes": 1600,
+       "sha256": "8f1f2d8d8c86cc944d674b731fedcd62129191a5b2d68f72c80303e5f70d38f3",
+       "state": "ok"
+      },
+      "schedule/round_2": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "meta": {
+        "complete": false
+       },
+       "raw_bytes": 1426,
+       "sha256": "b652a9b249a4c0f70f06c82c9da74809c9db53190c6d3bce909bbb6eaa039b51",
+       "state": "ok"
+      }
+     },
+     "updated_at": "<volatile>"
+    },
+    "data/v3/tournaments/17/seasons/61627/schedule/round_1.json.gz": "<binary>",
+    "data/v3/tournaments/17/seasons/61627/schedule/round_2.json.gz": "<binary>",
+    "logs/sofascore_scraper.log": "<binary>"
+   }
+  },
+  "request_layer_loaded": true,
+  "requests": [
+   {
+    "concurrent": [
+     "async /unique-tournament/17/seasons 200",
+     "async https://www.sofascore.com/ 200"
+    ]
+   },
+   {
+    "concurrent": [
+     "async /unique-tournament/17/season/61627/events/round/1 200",
+     "async /unique-tournament/17/season/61627/events/round/2 200",
+     "async /unique-tournament/17/season/61627/rounds 200",
+     "async https://www.sofascore.com/ 200"
+    ]
+   },
+   {
+    "concurrent": [
+     "async /unique-tournament/17/season/52186/events/last/0 200",
+     "async /unique-tournament/17/season/52186/events/next/0 404",
+     "async /unique-tournament/17/season/52186/rounds 200",
+     "async https://www.sofascore.com/ 200"
+    ]
+   },
+   {
+    "concurrent": [
+     "async /event/9100001 403",
+     "async /event/9100001 403",
+     "async /event/9100001 403",
+     "async /event/9100002 403",
+     "async /event/9100002 403",
+     "async /event/9100002 403",
+     "async /event/9100003 403",
+     "async /event/9100003 403",
+     "async /event/9100003 403",
+     "async /event/9100010 403",
+     "async /event/9100010 403",
+     "async /event/9100010 403",
+     "async https://www.sofascore.com/ 200"
+    ]
+   }
+  ],
+  "sleeps": {
+   "request-layer": 14,
+   "sofascore_scraper.client.transport": 4
+  },
+  "stderr": [
+   "LOG INFO ConfigManager: 1 leagues loaded",
+   "LOG INFO ConfigManager: Configuration manager started: 1 leagues loaded (<SANDBOX>/config/leagues.txt)",
+   "LOG INFO Store: state.db migration applied: 0001_initial",
+   "LOG INFO Store: state.db migration applied: 0002_job_manager",
+   "LOG INFO SyncService: Refreshing season list for league 17...",
+   {
+    "concurrent": []
+   },
+   {
+    "concurrent": [
+     "LOG INFO Listing: Season list of league 17 stored (2 seasons)"
+    ]
+   },
+   "LOG INFO SyncService: Fetching matches: league 17, season 61627",
+   {
+    "concurrent": []
+   },
+   {
+    "concurrent": [
+     "LOG INFO Listing: League 17, season 61627: 2 of 2 rounds listed matches"
+    ]
+   },
+   "LOG INFO SyncService: League 17, season 61627: 2 schedule pages, 3 matches listed",
+   "LOG INFO SyncService: Fetching matches: league 17, season 52186",
+   {
+    "concurrent": []
+   },
+   {
+    "concurrent": [
+     "LOG INFO Listing: League 17, season 52186: 1 distinct matches in the event pages, 1 pages kept",
+     "LOG INFO Listing: League 17, season 52186: no week-based rounds (1 listed); using the event pages"
+    ]
+   },
+   "LOG INFO SyncService: League 17, season 52186: 1 schedule pages, 1 matches listed",
+   "LOG INFO SyncService: Checking which matches need details...",
+   "LOG INFO Details: Fetching match details for all leagues",
+   "LOG INFO Details: League 17_Premier_League: 4 match ids",
+   "LOG INFO SyncService: Fetching match details: league all (4 matches)…",
+   "LOG INFO Details: Details will be fetched for 4 matches",
+   {
+    "concurrent": []
+   },
+   {
+    "concurrent": [
+     "LOG WARNING Breaker: Circuit breaker opened (4 failed requests in a row): 4 of 11 requests failed (4x 403, 1x 404). This job sends no more requests to SofaScore.",
+     "LOG WARNING FetchPipeline: Event request for match 9100001 failed (403)",
+     "LOG WARNING FetchPipeline: Event request for match 9100002 failed (403)",
+     "LOG WARNING FetchPipeline: Event request for match 9100003 failed (403)",
+     "LOG WARNING FetchPipeline: Event request for match 9100010 failed (403)",
+     "LOG WARNING Utils: 403 Forbidden (attempt 1/3): https://www.sofascore.com/api/v1/event/9100001",
+     "LOG WARNING Utils: 403 Forbidden (attempt 1/3): https://www.sofascore.com/api/v1/event/9100002",
+     "LOG WARNING Utils: 403 Forbidden (attempt 1/3): https://www.sofascore.com/api/v1/event/9100003",
+     "LOG WARNING Utils: 403 Forbidden (attempt 1/3): https://www.sofascore.com/api/v1/event/9100010",
+     "LOG WARNING Utils: 403 Forbidden (attempt 2/3): https://www.sofascore.com/api/v1/event/9100001",
+     "LOG WARNING Utils: 403 Forbidden (attempt 2/3): https://www.sofascore.com/api/v1/event/9100002",
+     "LOG WARNING Utils: 403 Forbidden (attempt 2/3): https://www.sofascore.com/api/v1/event/9100003",
+     "LOG WARNING Utils: 403 Forbidden (attempt 2/3): https://www.sofascore.com/api/v1/event/9100010",
+     "LOG WARNING Utils: 403 Forbidden (attempt 3/3): https://www.sofascore.com/api/v1/event/9100001",
+     "LOG WARNING Utils: 403 Forbidden (attempt 3/3): https://www.sofascore.com/api/v1/event/9100002",
+     "LOG WARNING Utils: 403 Forbidden (attempt 3/3): https://www.sofascore.com/api/v1/event/9100003",
+     "LOG WARNING Utils: 403 Forbidden (attempt 3/3): https://www.sofascore.com/api/v1/event/9100010"
+    ]
+   },
+   "LOG WARNING Details: Too many failed requests (rate limit or IP block); 0 matches were stored. Wait 30 minutes to 2 hours, keep the request rate at its default or use another IP, then run again",
+   "LOG INFO Details: Done: 0/4 matches (0.0%) processed successfully",
+   "LOG INFO SyncService: Too many failed requests (403); stopped fetching match details.",
+   "Stopped early: too many requests to SofaScore failed (403). No further requests were sent; wait a while and run it again."
+  ],
+  "stdout": []
+ },
+ "one_league": {
+  "argv": [
+   "sync",
+   "--tournament",
+   "17"
+  ],
+  "exit_code": 4,
+  "files": {
+   "added": {
+    "data/v3/tournaments/17/manifest.json": {
+     "created_at": "<volatile>",
+     "format": 1,
+     "id": 17,
+     "kind": "tournament",
+     "slices": {
+      "seasons": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "raw_bytes": 129,
+       "sha256": "ee74fb0914ac8a2fe995d578a3ecc0e0e4d27d14fbfba7ed2f3de9300366ae5a",
+       "state": "ok"
+      }
+     },
+     "updated_at": "<volatile>"
+    },
+    "data/v3/tournaments/17/seasons.json.gz": "<binary>",
+    "data/v3/tournaments/17/seasons/52186/manifest.json": {
+     "created_at": "<volatile>",
+     "format": 1,
+     "id": 52186,
+     "kind": "season",
+     "slices": {
+      "schedule/last_0": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "meta": {
+        "filtered": true
+       },
+       "raw_bytes": 832,
+       "sha256": "f682222c30aa64d24ec3eacf5eae722f91845db4617d649857377ee9f1ce3711",
+       "state": "ok"
+      }
+     },
+     "updated_at": "<volatile>"
+    },
+    "data/v3/tournaments/17/seasons/52186/schedule/last_0.json.gz": "<binary>",
+    "data/v3/tournaments/17/seasons/61627/manifest.json": {
+     "created_at": "<volatile>",
+     "format": 1,
+     "id": 61627,
+     "kind": "season",
+     "slices": {
+      "schedule/round_1": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "meta": {
+        "complete": true
+       },
+       "raw_bytes": 1600,
+       "sha256": "8f1f2d8d8c86cc944d674b731fedcd62129191a5b2d68f72c80303e5f70d38f3",
+       "state": "ok"
+      },
+      "schedule/round_2": {
+       "bytes": "<volatile>",
+       "checked_at": "<volatile>",
+       "fetched_at": "<volatile>",
+       "meta": {
+        "complete": false
+       },
+       "raw_bytes": 1426,
+       "sha256": "b652a9b249a4c0f70f06c82c9da74809c9db53190c6d3bce909bbb6eaa039b51",
+       "state": "ok"
+      }
+     },
+     "updated_at": "<volatile>"
+    },
+    "data/v3/tournaments/17/seasons/61627/schedule/round_1.json.gz": "<binary>",
+    "data/v3/tournaments/17/seasons/61627/schedule/round_2.json.gz": "<binary>",
+    "logs/sofascore_scraper.log": "<binary>"
+   }
+  },
+  "request_layer_loaded": true,
+  "requests": [
+   {
+    "concurrent": [
+     "async /unique-tournament/17/seasons 200",
+     "async https://www.sofascore.com/ 200"
+    ]
+   },
+   {
+    "concurrent": [
+     "async /unique-tournament/17/season/61627/events/round/1 200",
+     "async /unique-tournament/17/season/61627/events/round/2 200",
+     "async /unique-tournament/17/season/61627/rounds 200",
+     "async https://www.sofascore.com/ 200"
+    ]
+   },
+   {
+    "concurrent": [
+     "async /unique-tournament/17/season/52186/events/last/0 200",
+     "async /unique-tournament/17/season/52186/events/next/0 404",
+     "async /unique-tournament/17/season/52186/rounds 200",
+     "async https://www.sofascore.com/ 200"
+    ]
+   },
+   {
+    "concurrent": [
+     "async /event/9100001 403",
+     "async /event/9100001 403",
+     "async /event/9100001 403",
+     "async /event/9100002 403",
+     "async /event/9100002 403",
+     "async /event/9100002 403",
+     "async /event/9100003 403",
+     "async /event/9100003 403",
+     "async /event/9100003 403",
+     "async /event/9100010 403",
+     "async /event/9100010 403",
+     "async /event/9100010 403",
+     "async https://www.sofascore.com/ 200"
+    ]
+   }
+  ],
+  "sleeps": {
+   "request-layer": 14,
+   "sofascore_scraper.client.transport": 4
+  },
+  "stderr": [
+   "LOG INFO ConfigManager: 1 leagues loaded",
+   "LOG INFO ConfigManager: Configuration manager started: 1 leagues loaded (<SANDBOX>/config/leagues.txt)",
+   "LOG INFO Store: state.db migration applied: 0001_initial",
+   "LOG INFO Store: state.db migration applied: 0002_job_manager",
+   "LOG INFO SyncService: Refreshing season list for league 17...",
+   {
+    "concurrent": []
+   },
+   {
+    "concurrent": [
+     "LOG INFO Listing: Season list of league 17 stored (2 seasons)"
+    ]
+   },
+   "LOG INFO SyncService: Fetching matches: league 17, season 61627",
+   {
+    "concurrent": []
+   },
+   {
+    "concurrent": [
+     "LOG INFO Listing: League 17, season 61627: 2 of 2 rounds listed matches"
+    ]
+   },
+   "LOG INFO SyncService: League 17, season 61627: 2 schedule pages, 3 matches listed",
+   "LOG INFO SyncService: Fetching matches: league 17, season 52186",
+   {
+    "concurrent": []
+   },
+   {
+    "concurrent": [
+     "LOG INFO Listing: League 17, season 52186: 1 distinct matches in the event pages, 1 pages kept",
+     "LOG INFO Listing: League 17, season 52186: no week-based rounds (1 listed); using the event pages"
+    ]
+   },
+   "LOG INFO SyncService: League 17, season 52186: 1 schedule pages, 1 matches listed",
+   "LOG INFO SyncService: Checking which matches need details...",
+   "LOG INFO Details: Fetching match details for league 17",
+   "LOG INFO Details: League 17_Premier_League: 4 match ids",
+   "LOG INFO SyncService: Fetching match details: league 17 (4 matches)…",
+   "LOG INFO Details: Details will be fetched for 4 matches",
+   {
+    "concurrent": []
+   },
+   {
+    "concurrent": [
+     "LOG WARNING Breaker: Circuit breaker opened (4 failed requests in a row): 4 of 11 requests failed (4x 403, 1x 404). This job sends no more requests to SofaScore.",
+     "LOG WARNING FetchPipeline: Event request for match 9100001 failed (403)",
+     "LOG WARNING FetchPipeline: Event request for match 9100002 failed (403)",
+     "LOG WARNING FetchPipeline: Event request for match 9100003 failed (403)",
+     "LOG WARNING FetchPipeline: Event request for match 9100010 failed (403)",
+     "LOG WARNING Utils: 403 Forbidden (attempt 1/3): https://www.sofascore.com/api/v1/event/9100001",
+     "LOG WARNING Utils: 403 Forbidden (attempt 1/3): https://www.sofascore.com/api/v1/event/9100002",
+     "LOG WARNING Utils: 403 Forbidden (attempt 1/3): https://www.sofascore.com/api/v1/event/9100003",
+     "LOG WARNING Utils: 403 Forbidden (attempt 1/3): https://www.sofascore.com/api/v1/event/9100010",
+     "LOG WARNING Utils: 403 Forbidden (attempt 2/3): https://www.sofascore.com/api/v1/event/9100001",
+     "LOG WARNING Utils: 403 Forbidden (attempt 2/3): https://www.sofascore.com/api/v1/event/9100002",
+     "LOG WARNING Utils: 403 Forbidden (attempt 2/3): https://www.sofascore.com/api/v1/event/9100003",
+     "LOG WARNING Utils: 403 Forbidden (attempt 2/3): https://www.sofascore.com/api/v1/event/9100010",
+     "LOG WARNING Utils: 403 Forbidden (attempt 3/3): https://www.sofascore.com/api/v1/event/9100001",
+     "LOG WARNING Utils: 403 Forbidden (attempt 3/3): https://www.sofascore.com/api/v1/event/9100002",
+     "LOG WARNING Utils: 403 Forbidden (attempt 3/3): https://www.sofascore.com/api/v1/event/9100003",
+     "LOG WARNING Utils: 403 Forbidden (attempt 3/3): https://www.sofascore.com/api/v1/event/9100010"
+    ]
+   },
+   "LOG WARNING Details: Too many failed requests (rate limit or IP block); 0 matches were stored. Wait 30 minutes to 2 hours, keep the request rate at its default or use another IP, then run again",
+   "LOG INFO Details: Done: 0/4 matches (0.0%) processed successfully",
+   "LOG INFO SyncService: Too many failed requests (403); stopped fetching match details.",
+   "Stopped early: too many requests to SofaScore failed (403). No further requests were sent; wait a while and run it again."
+  ],
+  "stdout": []
+ }
+}

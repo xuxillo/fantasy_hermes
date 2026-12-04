@@ -1,0 +1,166 @@
+/* Ficha de campo: foto circular algo más grande, escudo del club en la
+   esquina inferior derecha y la posición debajo. Sin recuadro blanco,
+   para que los 11 jugadores quepan mejor dentro del campo y no se
+   solapen tanto. */
+
+.chip {
+  /* La ficha va en flujo dentro del slot de posición (positionSlot),
+     que la centra sobre el punto del campo con flex. */
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+
+  background: transparent;
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+.chip:hover {
+  transform: scale(1.06);
+}
+
+/* Estado "editando/drag" (CampoFutbol pasa isEditing=true a todo el
+   campo): solo sube el z-index para que la ficha en movimiento quede
+   por encima de las demás. */
+.chip.dragging {
+  z-index: 3;
+}
+
+.photoWrap {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+/* Anillo de selección alrededor del círculo de la foto */
+.selected .photoWrap {
+  outline: 2px solid #43a047;
+  outline-offset: 2px;
+}
+
+/* Escudo del club en la esquina inferior derecha de la foto */
+.shield {
+  position: absolute;
+  right: -3px;
+  bottom: -3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: white;
+  border: 1.5px solid white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+  font-size: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  z-index: 3;
+}
+
+.shield img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Posición debajo de la foto: píldora pequeña de fondo blanco
+   semitransparente para que se lea sobre el césped */
+.position {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  max-width: 90px;
+  font-size: 0.6rem;
+  font-weight: 800;
+  line-height: 1.2;
+  padding: 1px 7px 2px;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);
+  white-space: nowrap;
+}
+
+/* Nombre bajo la foto: blanco con sombra para leerse sobre el césped */
+.name {
+  max-width: 60px;
+  font-size: 0.6rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.75);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Colores por posición (antes eran el borde izquierdo de la tarjeta) */
+.portero .position,
+.defensa .position { color: #2e7d32; }
+
+.medio .position { color: #1565c0; }
+
+.delantero .position { color: #d81b4f; }
+
+/* Capitán: halo dorado iluminando la foto (en lugar de la vieja estrellita) */
+.captain .photoWrap {
+  box-shadow: 0 0 0 3px #ffd54f, 0 0 16px 5px rgba(255, 213, 79, 0.8);
+}
+
+/* Si el capitán está seleccionado a la vez: el anillo verde se separa
+   del halo dorado para que no se pisen */
+.captain.selected .photoWrap {
+  outline-offset: 5px;
+}
+
+/* =========================
+   CAMBIOS ENTRE ZONAS
+========================= */
+
+/* Destino válido de un cambio (Canon M343: "desde un jugador en el once se
+   iluminan sustitutos posibles de su posición"): brillo verde pulsante.
+   Definido tras .captain para que, si el capitán es destino, el verde
+   ilumine por encima del halo dorado. */
+.swapTarget {
+  z-index: 3;
+}
+
+.swapTarget .photoWrap {
+  outline: 3px solid #43a047;
+  outline-offset: 2px;
+  animation: swapPulse 1.1s ease-in-out infinite;
+}
+
+@keyframes swapPulse {
+  0%, 100% { box-shadow: 0 0 6px 2px rgba(67, 160, 71, 0.4); }
+  50% { box-shadow: 0 0 18px 6px rgba(67, 160, 71, 0.75); }
+}
+
+/* Lo que no es opción válida se atenúa durante un cambio en curso */
+.dimmed {
+  opacity: 0.45;
+  filter: saturate(0.5);
+}
+
+/* Canon §3: titular confirmado por alineaciones reales */
+.confirmedBadge {
+  position: absolute;
+  top: -3px;
+  left: -3px;
+  z-index: 3;
+  font-size: 0.5rem;
+  font-weight: 700;
+  line-height: 14px;
+  color: #fff;
+  background: #2e7d32;
+  border-radius: 50%;
+  width: 14px;
+  height: 14px;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}

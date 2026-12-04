@@ -1,0 +1,8 @@
+# sofascore_scraper.store.ClearReport
+# kaynak: sofascore_scraper/store/api.py
+@dataclass(frozen=True)
+class ClearReport:
+    scopes: Tuple[str, ...]
+    cleared: Tuple[str, ...]
+    v3_events: bool = False
+    catalog_rebuilt: bool = False

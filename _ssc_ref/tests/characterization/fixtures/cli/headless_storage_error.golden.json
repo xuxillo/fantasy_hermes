@@ -1,0 +1,106 @@
+{
+ "all_leagues": {
+  "argv": [
+   "sync",
+   "--only",
+   "events"
+  ],
+  "exit_code": 5,
+  "files": {
+   "added": {
+    "logs/sofascore_scraper.log": "<binary>"
+   }
+  },
+  "request_layer_loaded": true,
+  "requests": [
+   {
+    "concurrent": [
+     "async /event/9100003 200",
+     "async /event/9100003/h2h 200",
+     "async /event/9100003/incidents 200",
+     "async /event/9100003/lineups 200",
+     "async /event/9100003/pregame-form 200",
+     "async /event/9100003/statistics 200",
+     "async /event/9100003/team-streaks 200",
+     "async https://www.sofascore.com/ 200"
+    ]
+   }
+  ],
+  "sleeps": {
+   "request-layer": 7,
+   "sofascore_scraper.client.transport": 1
+  },
+  "stderr": [
+   "LOG INFO ConfigManager: 1 leagues loaded",
+   "LOG INFO ConfigManager: Configuration manager started: 1 leagues loaded (<SANDBOX>/config/leagues.txt)",
+   "LOG INFO SyncService: Checking which matches need details...",
+   "LOG INFO Details: Fetching match details for all leagues",
+   "LOG INFO Details: League 17_Premier_League: 4 match ids",
+   "LOG INFO SyncService: Fetching match details: league all (1 matches)…",
+   "LOG INFO Details: Details will be fetched for 1 matches",
+   {
+    "concurrent": []
+   },
+   {
+    "concurrent": [
+     "LOG ERROR FetchPipeline: Match 9100003 could not be stored: Data could not be written to disk (Permission denied): <SANDBOX>/data/v3/events/9/100/9100003"
+    ]
+   },
+   "Storage error: storage error: Permission denied (<SANDBOX>/data/v3/events/9/100/9100003)"
+  ],
+  "stdout": []
+ },
+ "one_league": {
+  "argv": [
+   "sync",
+   "--only",
+   "events",
+   "--tournament",
+   "17"
+  ],
+  "exit_code": 5,
+  "files": {
+   "added": {
+    "logs/sofascore_scraper.log": "<binary>"
+   }
+  },
+  "request_layer_loaded": true,
+  "requests": [
+   {
+    "concurrent": [
+     "async /event/9100003 200",
+     "async /event/9100003/h2h 200",
+     "async /event/9100003/incidents 200",
+     "async /event/9100003/lineups 200",
+     "async /event/9100003/pregame-form 200",
+     "async /event/9100003/statistics 200",
+     "async /event/9100003/team-streaks 200",
+     "async https://www.sofascore.com/ 200"
+    ]
+   }
+  ],
+  "sleeps": {
+   "request-layer": 7,
+   "sofascore_scraper.client.transport": 1
+  },
+  "stderr": [
+   "LOG INFO ConfigManager: 1 leagues loaded",
+   "LOG INFO ConfigManager: Configuration manager started: 1 leagues loaded (<SANDBOX>/config/leagues.txt)",
+   "LOG INFO SyncService: Checking which matches need details...",
+   "LOG INFO Details: Fetching match details for league 17",
+   "LOG INFO Details: League 17_Premier_League: 4 match ids",
+   "LOG INFO SyncService: Fetching match details: league 17 (1 matches)…",
+   "LOG INFO Details: Details will be fetched for 1 matches",
+   {
+    "concurrent": []
+   },
+   {
+    "concurrent": [
+     "LOG ERROR FetchPipeline: Match 9100003 could not be stored: Data could not be written to disk (Permission denied): <SANDBOX>/data/v3/events/9/100/9100003"
+    ]
+   },
+   "Storage error: storage error: Permission denied (<SANDBOX>/data/v3/events/9/100/9100003)"
+  ],
+  "stdout": []
+ }
+}

@@ -1,0 +1,7 @@
+# sofascore_scraper.store.EventState
+# kaynak: sofascore_scraper/store/events.py
+@dataclass(frozen=True)
+class EventState:
+    event: EventRow
+    slices: Tuple[SliceInfo, ...]
+    def slice(self, key: str, sub: str = '') -> SliceInfo

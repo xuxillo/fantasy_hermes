@@ -1,0 +1,9 @@
+# sofascore_scraper.store.CategoryRow
+# kaynak: sofascore_scraper/store/entities.py
+@dataclass(frozen=True)
+class CategoryRow:
+    id: int
+    sport: Optional[str]
+    name: Optional[str]
+    slug: Optional[str]
+    alpha2: Optional[str]

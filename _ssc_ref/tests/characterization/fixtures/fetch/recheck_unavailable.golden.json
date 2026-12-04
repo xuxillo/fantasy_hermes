@@ -1,0 +1,72 @@
+{
+ "all": {
+  "matches": 1,
+  "scanned": 1,
+  "slices": 2
+ },
+ "default": {
+  "matches": 1,
+  "scanned": 2,
+  "slices": 1
+ },
+ "default_again": {
+  "matches": 0,
+  "scanned": 1,
+  "slices": 0
+ },
+ "markers_after_all": {},
+ "markers_after_default": {
+  "9100002": {
+   "lineups": {
+    "empty": 2,
+    "error": null,
+    "unverified": 0
+   },
+   "pregame_form": {
+    "empty": 2,
+    "error": null,
+    "unverified": 0
+   }
+  }
+ },
+ "markers_before": {
+  "9100001": {
+   "statistics": {
+    "empty": 0,
+    "error": null,
+    "unverified": 2
+   }
+  },
+  "9100002": {
+   "lineups": {
+    "empty": 2,
+    "error": null,
+    "unverified": 0
+   },
+   "pregame_form": {
+    "empty": 2,
+    "error": null,
+    "unverified": 0
+   }
+  }
+ },
+ "requests_after_all": [
+  {
+   "concurrent": [
+    "async /event/9100002 200",
+    "async /event/9100002/lineups 200",
+    "async /event/9100002/pregame-form 404",
+    "async https://www.sofascore.com/ 200"
+   ]
+  }
+ ],
+ "requests_after_default": [
+  {
+   "concurrent": [
+    "async /event/9100001 200",
+    "async /event/9100001/statistics 200",
+    "async https://www.sofascore.com/ 200"
+   ]
+  }
+ ]
+}

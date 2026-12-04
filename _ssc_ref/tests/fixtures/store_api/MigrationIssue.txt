@@ -1,0 +1,8 @@
+# sofascore_scraper.store.MigrationIssue
+# kaynak: sofascore_scraper/store/migrate.py
+@dataclass(frozen=True)
+class MigrationIssue:
+    kind: str
+    key: str
+    path: str = ''
+    detail: str = ''

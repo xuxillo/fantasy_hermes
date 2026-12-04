@@ -1,0 +1,512 @@
+.page {
+  min-height: 100vh;
+  background: #eaf6e7;
+  padding: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* CABECERA */
+.header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.header h1 {
+  color: #214122;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: #667566;
+}
+
+/* PRESUPUESTO */
+.budgetSection {
+  max-width: 900px;
+  margin: 0 auto 24px;
+}
+
+.budgetCard {
+  background: white;
+  border-radius: 18px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,.08);
+}
+
+.budgetHeader {
+  color: #6a7a6a;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 12px;
+}
+
+.money {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #2e7d32;
+  margin-bottom: 18px;
+  line-height: 1.1;
+}
+
+.budgetDetails {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(33, 65, 34, 0.08);
+}
+
+.budgetDetails > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.budgetDetails span {
+  color: #7a8a7a;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.budgetDetails strong {
+  color: #1b3a1c;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+/* RECORDATORIOS */
+.reminderSection {
+  max-width: 900px;
+  margin: 0 auto 24px;
+}
+
+.reminderCard {
+  background: #fff8e1;
+  border-radius: 18px;
+  padding: 18px 22px;
+  box-shadow: 0 3px 10px rgba(0,0,0,.06);
+  border: 1px solid #ffe082;
+}
+
+.reminderHeader {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #e65100;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.list li {
+  margin-bottom: 10px;
+  color: #4a4a4a;
+  line-height: 1.5;
+  padding-left: 24px;
+  position: relative;
+  font-size: 0.95rem;
+}
+
+.list li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: #f57f17;
+  font-weight: 700;
+}
+
+/* SUPERTABLÓN - EL PROTAGONISTA */
+.superSection {
+  max-width: 900px;
+  margin: 8px auto 0;
+}
+
+.superHeader {
+  text-align: center;
+  margin-bottom: 24px;
+  padding: 0 4px;
+}
+
+.superTitleWrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.superIcon {
+  font-size: 1.7rem;
+}
+
+.superTitle {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #214122;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.superSubtitle {
+  color: #667566;
+  font-size: 0.95rem;
+}
+
+/* FEED DE TARJETAS */
+.superFeed {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.superCard {
+  border-radius: 18px;
+  padding: 20px 22px;
+  background: white;
+  border-left: 4px solid var(--accent-color, #2e7d32);
+  box-shadow: 0 3px 10px rgba(0,0,0,.08);
+  animation: slideUp 0.4s ease both;
+}
+
+.superCard.unread {
+  box-shadow: 0 4px 14px rgba(0,0,0,.14);
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.typeBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 100px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--accent-color, #2e7d32);
+  flex-shrink: 0;
+}
+
+.timestamp {
+  color: #8a9a8a;
+  font-size: 0.75rem;
+  font-weight: 500;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.cardBody {
+  margin-bottom: 16px;
+}
+
+.cardTitle {
+  color: #214122;
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0 0 8px 0;
+}
+
+.cardContent {
+  color: #4a5a4a;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.cardFooter {
+  padding-top: 12px;
+  border-top: 1px solid rgba(33, 65, 34, 0.08);
+}
+
+.actionBtn {
+  border: none;
+  background: #43a047;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.actionBtn:hover {
+  background: #388e3c;
+}
+
+/* LOAD MORE BUTTON */
+.loadMoreBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  margin-top: 24px;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(33,65,34,.2);
+  background: white;
+  color: #2e7d32;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.loadMoreBtn:hover {
+  background: #e8f5e9;
+}
+
+/* ESTADO VACÍO */
+.emptySuper {
+  text-align: center;
+  padding: 40px 24px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 3px 10px rgba(0,0,0,.08);
+}
+
+.emptyIcon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 14px;
+  opacity: 0.6;
+}
+
+.emptySuper h3 {
+  color: #214122;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+}
+
+.emptySuper p {
+  color: #667566;
+  font-size: 0.95rem;
+  margin: 0 0 12px 0;
+  line-height: 1.5;
+}
+
+.emptyHint {
+  color: #8a9a8a !important;
+  font-size: 0.85rem !important;
+  font-style: italic;
+}
+
+/* PRÓXIMA JORNADA - Calendario + Countdown */
+.fixturesSection {
+  max-width: 900px;
+  margin: 0 auto 24px;
+}
+
+.fixturesHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding: 0 4px;
+}
+
+.fixturesIcon {
+  font-size: 1.5rem;
+}
+
+.fixturesTitle {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #214122;
+  letter-spacing: 0.02em;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.countdown {
+  color: #2e7d32;
+  font-weight: 700;
+  background: #e8f5e9;
+  padding: 2px 10px;
+  border-radius: 100px;
+  font-size: 0.95rem;
+}
+
+.badgeFinished {
+  font-size: 0.7rem;
+  font-weight: 700;
+  background: #43a047;
+  color: #fff;
+  padding: 2px 10px;
+  border-radius: 100px;
+  margin-left: 8px;
+  letter-spacing: 0.04em;
+}
+
+.fixturesList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fixtureCard {
+  background: white;
+  border-radius: 14px;
+  padding: 14px 18px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.06);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fixtureTeams {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  color: #1b3a1c;
+  font-size: 0.95rem;
+}
+
+.fixtureVs {
+  color: #8a9a8a;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.fixtureAway {
+  text-align: right;
+  flex: 1;
+}
+
+.fixtureMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+  color: #6a7a6a;
+}
+
+.fixtureTime {
+  color: #6a7a6a;
+  font-weight: 600;
+}
+
+.fixture-status {
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+}
+
+.fixture-status.finished {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.fixture-status.notstarted {
+  background: #f5f5f5;
+  color: #757575;
+}
+
+.fixture-status.in_progress {
+  background: #ffebee;
+  color: #d32f2f;
+}
+
+.fixturesMore {
+  display: block;
+  text-align: center;
+  color: #2e7d32;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 10px;
+  transition: background 0.15s ease;
+}
+
+.fixturesMore:hover {
+  background: #e8f5e9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 640px) {
+  .page {
+    padding: 24px 16px;
+  }
+
+  .header h1 {
+    font-size: 2rem;
+  }
+
+  .money {
+    font-size: 2rem;
+  }
+
+  .budgetDetails {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .superTitle {
+    font-size: 1.4rem;
+  }
+
+  .superCard {
+    padding: 20px;
+  }
+
+  .cardTitle {
+    font-size: 1rem;
+  }
+
+  .cardContent {
+    font-size: 0.9rem;
+  }
+}
+
+/* La página ocupa el ancho completo, igual que el resto de páginas
+   (fondo verde a todo el viewport). Las columnas de contenido se
+   centran con su propio max-width (ver secciones de abajo). */
+
+/* REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+  .superCard,
+  .superIcon,
+  .reminderCard {
+    animation: none !important;
+    transition: none !important;
+  }
+}

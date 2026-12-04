@@ -1,0 +1,7 @@
+# sofascore_scraper.store.SnapshotInfo
+# kaynak: sofascore_scraper/store/history.py
+@dataclass(frozen=True)
+class SnapshotInfo:
+    n: int
+    fetched_at: datetime
+    sha256: str

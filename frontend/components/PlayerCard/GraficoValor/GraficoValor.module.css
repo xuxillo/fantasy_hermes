@@ -1,0 +1,135 @@
+.container {
+  width: 100%;
+}
+
+.chart {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  padding: 16px 12px 10px;
+
+  border-radius: 12px;
+  background: #f6faf5;
+  border: 1px solid #e3efdf;
+
+  box-sizing: border-box;
+}
+
+.chartInner {
+  position: relative;
+
+  min-width: max-content;
+
+  height: 240px;
+}
+
+.lineChart {
+  position: absolute;
+
+  top: 40px;
+  left: 32px;
+
+  width: calc(100% - 64px);
+  height: 200px;
+
+  color: #000;
+
+  overflow: visible;
+
+  pointer-events: none;
+
+  z-index: 0;
+}
+
+.points {
+  position: relative;
+
+  display: flex;
+  align-items: stretch;
+
+  gap: 18px;
+
+  height: 100%;
+
+  z-index: 1;
+}
+
+.pointWrapper {
+  position: relative;
+
+  width: 64px;
+  min-width: 64px;
+
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.valueLabel {
+  min-height: 18px;
+
+  font-size: 0.75rem;
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+.change {
+  min-height: 18px;
+
+  font-size: 0.7rem;
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+.increase {
+  color: #218838;
+}
+
+.decrease {
+  color: #c82333;
+}
+
+.graphArea {
+  position: relative;
+
+  flex: 1;
+
+  width: 100%;
+
+  margin-top: 4px;
+  margin-bottom: 8px;
+
+  border-bottom: 1px solid #d8e6d4;
+}
+
+.point {
+  position: absolute;
+
+  left: 50%;
+
+  width: 10px;
+  height: 10px;
+
+  transform: translate(-50%, 50%);
+
+  border-radius: 50%;
+
+  background: #218838;
+  border: 2px solid white;
+
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+.date {
+  font-size: 0.75rem;
+  font-weight: 600;
+
+  color: #666;
+
+  white-space: nowrap;
+}
