@@ -27,11 +27,16 @@ jobs:
           python-version: '3.13'
           cache: 'pip'
 
+      - name: Install system dependencies (xvfb for headless Chromium)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y xvfb
+
       - name: Install Python dependencies
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
-          # Instalar el scraper en modo editable
+          # Instalar el scraper en modo editable (para que playwright esté disponible)
           pip install -e _ssc_ref
 
       - name: Install Playwright browsers with system deps
@@ -43,39 +48,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-      - name: Configure SofaScore scraper (follow LaLiga current season)
+      - name: Download SofaScore data (teams, players, fixtures, stats) via xvfb-run
         run: |
-          # Configurar el scraper para seguir LaLiga (torneo 8) solo temporada actual
-          python -m sofascore_scraper.cli.main follows add tournament 8 --sport football --seasons current
-
-      - name: Sync SofaScore data (download current season)
-        run: |
-          # Sincronizar solo LaLiga temporada actual (usando el follow configurado)
-          # --progress text muestra progreso en logs de GitHub Actions
-          python -m sofascore_scraper.cli.main sync --follow tournament:8 --progress text
-
-      - name: Export matches to JSONL
-        run: |
-          python -m sofascore_scraper.cli.main export \
-            --dataset events \
-            --tournament 8 \
-            --season 97268 \
-            --format jsonl \
-            --out data/sofascore/matches.jsonl
-
-      - name: Export slices (lineups/stats) to JSONL (raw schema for full payload)
-        run: |
-          python -m sofascore_scraper.cli.main export \
-            --dataset slices \
-            --tournament 8 \
-            --season 97268 \
-            --format jsonl \
-            --schema raw \
-            --out data/sofascore/raw_slices.jsonl
-
-      - name: Convert to Gurutze Fantasy JSON format
-        run: |
-          python scripts/convert_scraper_export.py
+          # xvfb-run simula un display virtual para que Chromium no se detecte como headless
+          xvfb-run --auto-servernum python scripts/download_sofascore_data.py --mode all --output-dir data/sofascore
 
       - name: Check for changes
         id: changes
@@ -111,6 +87,11 @@ jobs:
               echo "  - $(basename $f): $count registros" >> $GITHUB_STEP_SUMMARY
             fi
           done
+          # Contar match_stats
+          stats_count=$(find data/sofascore/match_stats -name "*.json" 2>/dev/null | wc -l)
+          if [ "$stats_count" -gt 0 ]; then
+            echo "  - match_stats/: $stats_count partidos con estadísticas" >> $GITHUB_STEP_SUMMARY
+          fi
           if [ "${{ steps.changes.outputs.changed }}" = "true" ]; then
             echo "- **Estado**: Cambios commiteados y pusheados ✅" >> $GITHUB_STEP_SUMMARY
           else
