@@ -1,0 +1,125 @@
+{
+  "count": 20,
+  "teams": [
+    {
+      "id": 2885,
+      "name": "Deportivo Alavés",
+      "short_name": "Alavés",
+      "slug": "deportivo-alavés"
+    },
+    {
+      "id": 2859,
+      "name": "Getafe",
+      "short_name": "Getafe",
+      "slug": "getafe"
+    },
+    {
+      "id": 2833,
+      "name": "Sevilla",
+      "short_name": "Sevilla",
+      "slug": "sevilla"
+    },
+    {
+      "id": 2818,
+      "name": "Rayo Vallecano",
+      "short_name": "Vallecano",
+      "slug": "rayo-vallecano"
+    },
+    {
+      "id": 2835,
+      "name": "Real Racing Club",
+      "short_name": "Club",
+      "slug": "real-racing-club"
+    },
+    {
+      "id": 2819,
+      "name": "Villarreal",
+      "short_name": "Villarreal",
+      "slug": "villarreal"
+    },
+    {
+      "id": 2814,
+      "name": "Espanyol",
+      "short_name": "Espanyol",
+      "slug": "espanyol"
+    },
+    {
+      "id": 2849,
+      "name": "Levante UD",
+      "short_name": "UD",
+      "slug": "levante-ud"
+    },
+    {
+      "id": 2832,
+      "name": "Deportivo de A Coruña",
+      "short_name": "Coruña",
+      "slug": "deportivo-de-a-coruña"
+    },
+    {
+      "id": 2846,
+      "name": "Elche",
+      "short_name": "Elche",
+      "slug": "elche"
+    },
+    {
+      "id": 2836,
+      "name": "Atlético Madrid",
+      "short_name": "Madrid",
+      "slug": "atlético-madrid"
+    },
+    {
+      "id": 2830,
+      "name": "Málaga CF",
+      "short_name": "CF",
+      "slug": "málaga-cf"
+    },
+    {
+      "id": 2816,
+      "name": "Real Betis",
+      "short_name": "Betis",
+      "slug": "real-betis"
+    },
+    {
+      "id": 2824,
+      "name": "Real Sociedad",
+      "short_name": "Sociedad",
+      "slug": "real-sociedad"
+    },
+    {
+      "id": 2825,
+      "name": "Athletic Club",
+      "short_name": "Club",
+      "slug": "athletic-club"
+    },
+    {
+      "id": 2828,
+      "name": "Valencia",
+      "short_name": "Valencia",
+      "slug": "valencia"
+    },
+    {
+      "id": 2821,
+      "name": "Celta Vigo",
+      "short_name": "Vigo",
+      "slug": "celta-vigo"
+    },
+    {
+      "id": 2829,
+      "name": "Real Madrid",
+      "short_name": "Madrid",
+      "slug": "real-madrid"
+    },
+    {
+      "id": 2817,
+      "name": "FC Barcelona",
+      "short_name": "Barcelona",
+      "slug": "fc-barcelona"
+    },
+    {
+      "id": 2820,
+      "name": "Osasuna",
+      "short_name": "Osasuna",
+      "slug": "osasuna"
+    }
+  ]
+}

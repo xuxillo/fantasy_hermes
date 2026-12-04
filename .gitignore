@@ -1,0 +1,39 @@
+# Entornos y secretos
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Bases de datos locales y copias
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.dump
+
+# Dependencias y archivos generados
+__pycache__/
+*.pyc
+node_modules/
+.next/
+out/
+coverage/
+
+# Logs y archivos temporales
+*.log
+*.tmp
+tmp/
+
+# IDE y sistema
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# --- fantasy_hermes specific ---
+# _ssc_ref datos del scraper (pesados, se regeneran en CI)
+_ssc_ref/data/
+# Archivos JSONL temporales de exportación (pesados)
+*.jsonl
+!data/sofascore/*.json

@@ -1,0 +1,11 @@
+# Core HTTP client with TLS fingerprinting (Cloudflare bypass)
+curl_cffi>=0.17.0
+
+# Browser automation for Cloudflare Turnstile challenges (headless Linux)
+playwright>=1.65.0
+
+# Data processing
+python-dotenv>=1.0.0
+
+# Optional: for Supabase integration if needed
+# supabase>=2.10.0
