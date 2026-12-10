@@ -28,7 +28,7 @@ if not SUPABASE_URL or not SUPABASE_KEY:
     print("❌ Faltan SUPABASE_URL o SUPABASE_SERVICE_ROLE_KEY en env")
     sys.exit(1)
 
-supabase = create_client(SUPABASE_URL, SUPABASE_KEY)
+supabase = create_client(SUPABASE_URL, SUPABASE_KEY).schema("fantasy_final")
 
 
 def upsert(table: str, rows: list[dict], on_conflict: str) -> int:
