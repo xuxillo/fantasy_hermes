@@ -1,0 +1,48 @@
+name: Sync GitHub JSON → Supabase
+
+on:
+  workflow_run:
+    workflows: ["Update SofaScore Data"]
+    types:
+      - completed
+  workflow_dispatch:  # Permite ejecución manual
+
+permissions:
+  contents: read  # Solo leer el repo
+
+jobs:
+  sync-to-supabase:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: 'pip'
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Sync JSON data to Supabase
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          python scripts/sync_to_supabase.py
+
+      - name: Summary
+        run: |
+          echo "## Sync a Supabase completado" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "- **Fecha**: $(date -u +'%Y-%m-%d %H:%M UTC')" >> $GITHUB_STEP_SUMMARY
+          echo "- **Trigger**: ${{ github.event_name }}" >> $GITHUB_STEP_SUMMARY
+          echo "- **Estado**: ✅ Sincronizado" >> $GITHUB_STEP_SUMMARY
