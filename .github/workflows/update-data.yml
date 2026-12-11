@@ -43,15 +43,43 @@ jobs:
         run: |
           playwright install --with-deps chromium
 
+      - name: Configure SofaScore scraper (follow LaLiga current season)
+        run: |
+          # Configurar el scraper para seguir LaLiga (torneo 8) solo temporada actual
+          python -m sofascore_scraper.cli.main follows add tournament 8 --sport football --seasons current
+
+      - name: Sync SofaScore data (download current season via _ssc_ref scraper)
+        run: |
+          # Sincronizar solo LaLiga temporada actual usando el scraper _ssc_ref (anti-bot robusto)
+          xvfb-run --auto-servernum python -m sofascore_scraper.cli.main sync --follow tournament:8 --progress text
+
+      - name: Export matches to JSONL
+        run: |
+          python -m sofascore_scraper.cli.main export \
+            --dataset events \
+            --tournament 8 \
+            --season 97268 \
+            --format jsonl \
+            --out data/sofascore/matches.jsonl
+
+      - name: Export slices (lineups/stats) to JSONL (raw schema for full payload)
+        run: |
+          python -m sofascore_scraper.cli.main export \
+            --dataset slices \
+            --tournament 8 \
+            --season 97268 \
+            --format jsonl \
+            --schema raw \
+            --out data/sofascore/raw_slices.jsonl
+
+      - name: Convert to Gurutze Fantasy JSON format
+        run: |
+          python scripts/convert_scraper_export.py
+
       - name: Configure Git
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-
-      - name: Download SofaScore data (teams, players, fixtures, stats) via xvfb-run
-        run: |
-          # xvfb-run simula un display virtual para que Chromium no se detecte como headless
-          xvfb-run --auto-servernum python scripts/download_sofascore_data.py --mode all --output-dir data/sofascore
 
       - name: Check for changes
         id: changes
