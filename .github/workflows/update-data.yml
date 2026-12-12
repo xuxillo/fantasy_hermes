@@ -5,6 +5,8 @@ on:
     # Lunes y viernes a las 08:00 UTC
     - cron: '0 8 * * 1,5'
   workflow_dispatch:  # Permite ejecución manual
+  push:
+    branches: [main]
 
 permissions:
   contents: write  # Necesario para git push
